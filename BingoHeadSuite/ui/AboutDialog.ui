@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>AboutDialog</class>
+ <widget class="QDialog" name="AboutDialog">
+  <property name="windowTitle">
+   <string>About</string>
+  </property>
+  <property name="windowFlags">
+    <set>Qt::Dialog | Qt::WindowTitleHint | Qt::WindowCloseButtonHint</set>
+  </property>
+  <property name="styleSheet">
+    <string notr="true">
+      QDialog{ background:#181818; color:#0ed145; border-radius:10px; }
+      QLabel{ color:#0ed145; }
+      #titleLabel{ font-weight:bold; font-size:18px; }
+      #descLabel{ color:#0ed145; font-size:18px; }
+      QFrame#card{ background:#111; border:1px solid #2a2a2a; border-radius:10px; }
+      QPushButton{
+      background:#181818; color:#0ed145; border:1px solid #333;
+      border-radius:12px; padding:12px 24px; font-weight:bold;
+      }
+      QPushButton:hover{ background:#303030; }
+      QPushButton:pressed{ background:#222; }
+    </string>
+  </property>
+
+  <layout class="QVBoxLayout" name="root">
+   <property name="leftMargin"><number>12</number></property>
+   <property name="topMargin"><number>12</number></property>
+   <property name="rightMargin"><number>12</number></property>
+   <property name="bottomMargin"><number>12</number></property>
+   <property name="spacing"><number>12</number></property>
+
+   <item>
+    <widget class="QLabel" name="titleLabel">
+     <property name="text"><string>BingoHeadSuite</string></property>
+     <property name="alignment"><set>Qt::AlignHCenter</set></property>
+     <property name="objectName"><string>titleLabel</string></property>
+    </widget>
+   </item>
+
+   <item>
+    <widget class="QLabel" name="pictureLabel">
+     <property name="alignment"><set>Qt::AlignHCenter</set></property>
+  <property name="styleSheet">
+    <string notr="true">
+      QLabel{image:url(:/Head.png);}
+    </string>
+  </property>
+    <property name="minimumSize">
+      <size>
+        <width>256</width>
+        <height>256</height>
+      </size>
+    </property>
+
+    </widget>
+   </item>
+
+   <item>
+    <widget class="QFrame" name="card">
+     <layout class="QVBoxLayout" name="cardLayout">
+      <property name="leftMargin"><number>16</number></property>
+      <property name="topMargin"><number>16</number></property>
+      <property name="rightMargin"><number>16</number></property>
+      <property name="bottomMargin"><number>16</number></property>
+      <property name="spacing"><number>10</number></property>
+
+      <item>
+       <widget class="QLabel" name="descLabel">
+        <property name="objectName"><string>descLabel</string></property>
+        <property name="alignment"><set>Qt::AlignJustify</set></property>
+        <property name="wordWrap"><bool>true</bool></property>
+        <property name="text">
+         <string>A tool for recording and playback of binaural (stereo) sound, featuring hardware calibration support.</string>
+        </property>
+       </widget>
+      </item>
+
+      <item>
+       <layout class="QGridLayout" name="grid">
+        <property name="horizontalSpacing"><number>12</number></property>
+        <property name="verticalSpacing"><number>6</number></property>
+
+        <item row="0" column="0"><widget class="QLabel" name="verLbl"><property name="text"><string>Version:</string></property></widget></item>
+        <item row="0" column="1"><widget class="QLabel" name="verVal"><property name="text"><string>1.0.0.1673</string></property></widget></item>
+
+        <item row="1" column="0"><widget class="QLabel" name="buildLbl"><property name="text"><string>Build date:</string></property></widget></item>
+        <item row="1" column="1"><widget class="QLabel" name="buildVal"><property name="text"><string>2025.09.20</string></property></widget></item>
+
+        <item row="2" column="0"><widget class="QLabel" name="supportLbl"><property name="text"><string>Support:</string></property></widget></item>
+        <item row="2" column="1"><widget class="QLabel" name="supportVal"><property name="text"><string>bingo.head.lab@inbox.ru</string></property></widget></item>
+
+       </layout>
+      </item>
+     </layout>
+    </widget>
+   </item>
+
+   <item>
+    <layout class="QHBoxLayout" name="btnRow">
+     <item><widget class="QPushButton" name="okBtn"><property name="text"><string>OK</string></property></widget></item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ui version="4.0">
+  <class>SettingsWindow</class>
+  <widget class="QWidget" name="SettingsWindow">
+    <property name="windowTitle">
+      <string>Settings</string>
+    </property>
+    <property name="styleSheet">
+      <string notr="true">
+        QWidget#SettingsWindow{background-color:#181818;}
+        QFrame#frameRoot{background-color:#181818;color:#0ed145;border:1px solid #333;border-radius:10px;}
+        QLabel{color:#0ed145;}
+        QLineEdit,QComboBox,QSpinBox,QDoubleSpinBox,QCheckBox,QRadioButton,QTextEdit{background:#181818;color:#0ed145;border:1px solid #333;border-radius:6px;padding:4px;}
+        QSlider::groove:horizontal{height:6px;background:#1f1f1f;border-radius:3px;}
+        QSlider::handle:horizontal{image:url(:/SliderPointer.png);width:16px;height:16px;margin:-5px 0;}
+        QPushButton{background:#181818;color:#0ed145;border:1px solid #333;border-radius:8px;padding:8px;}
+        QPushButton:hover{background:#505050;}
+        QPushButton:disabled{color:#4a4a4a;}
+        QCheckBox::indicator:checked{image:url(:/Checked.png);width:16px;height:16px;}
+        QCheckBox::indicator:unchecked{image:url(:/UnChecked.png);}
+        QRadioButton::indicator:checked{image:url(:/RadioChecked.png);width:16px;height:16px;}
+        QRadioButton::indicator:unchecked{image:url(:/RadioUnChecked.png);}
+        QTabWidget::pane{border-top:none;background-color:#181818;color:#0ed145;border-radius:10px;}
+        QTabBar::tab{background-color:#181818;border-bottom:none;color:#0ed145;border:1px solid #333;border-radius:8px;padding:8px;}
+        QTabBar::tab:selected{background-color:#303030;color:#0ed145;border:1px solid #333;border-radius:8px;padding:8px;}
+        QTabBar::tab:hover{background-color:#505050;color:#0ed145;border:1px solid #333;border-radius:8px;padding:8px;}
+        QComboBox QAbstractItemView {
+        background: #0f0f10;color: #0ed145;border: 1px solid #303030;outline: none;selection-background-color: #123b12;selection-color: #b6ffb6;}
+        QComboBox QAbstractItemView::item { padding: 4px 10px;height: 22px;}
+        QComboBox QAbstractItemView::item:selected { background:#123b12; color:#b6ffb6; }
+        QComboBox QAbstractItemView::item:hover    { background:#1a471a; }
+        QComboBox QAbstractItemView QScrollBar:vertical { background:#0f0f10; width:10px; margin:0; }
+        QComboBox QAbstractItemView QScrollBar::handle:vertical { background:#2a2a2a; min-height:24px; border-radius:4px; }
+        QComboBox QAbstractItemView QScrollBar::add-line:vertical,
+        QComboBox QAbstractItemView QScrollBar::sub-line:vertical { height:0; }
+      </string>
+    </property>
+    <property name="minimumSize">
+      <size>
+        <width>600</width>
+        <height>450</height>
+      </size>
+    </property>
+
+    <layout class="QVBoxLayout" name="mainLayout">
+      <property name="leftMargin"><number>8</number></property>
+      <property name="topMargin"><number>8</number></property>
+      <property name="rightMargin"><number>8</number></property>
+      <property name="bottomMargin"><number>8</number></property>
+      <property name="spacing"><number>8</number></property>
+
+      <item>
+        <widget class="QFrame" name="frameRoot">
+          <property name="frameShape"><enum>QFrame::NoFrame</enum></property>
+          <layout class="QVBoxLayout" name="frameLayout">
+            <property name="leftMargin"><number>12</number></property>
+            <property name="topMargin"><number>12</number></property>
+            <property name="rightMargin"><number>12</number></property>
+            <property name="bottomMargin"><number>12</number></property>
+            <property name="spacing"><number>8</number></property>
+
+            <item>
+              <widget class="QTabWidget" name="tabs">
+                <property name="tabPosition"><enum>QTabWidget::North</enum></property>
+
+                <widget class="QWidget" name="tabAudio">
+                  <attribute name="title"><string>Audio I/O</string></attribute>
+                  <layout class="QGridLayout" name="gridAudio">
+                    <property name="horizontalSpacing"><number>12</number></property>
+                    <property name="verticalSpacing"><number>8</number></property>
+                    <property name="leftMargin"><number>6</number></property>
+                    <property name="topMargin"><number>6</number></property>
+                    <property name="rightMargin"><number>6</number></property>
+                    <property name="bottomMargin"><number>6</number></property>
+
+                    <item row="1" column="0"><widget class="QLabel" name="apiLbl"><property name="text"><string>Driver:</string></property></widget></item>
+                    <item row="1" column="1"><widget class="QComboBox" name="apiCombo" /></item>
+                    <item row="1" column="2"><widget class="QPushButton" name="refreshApis"><property name="text"><string>Refresh</string></property></widget></item>
+
+                    <item row="2" column="0">
+                      <widget class="QLabel" name="audioHeader">
+                        <property name="text"><string>Audio devices</string></property>
+                        <property name="styleSheet"><string>font-weight:bold;</string></property>
+                      </widget>
+                    </item>
+
+                    <item row="3" column="0"><widget class="QLabel" name="inpLbl"><property name="text"><string>Input device:</string></property></widget></item>
+                    <item row="3" column="1"><widget class="QComboBox" name="inputCombo" /></item>
+                    <item row="3" column="2"><widget class="QPushButton" name="refreshInput"><property name="text"><string>Refresh</string></property></widget></item>
+
+                    <item row="4" column="0"><widget class="QLabel" name="outLbl"><property name="text"><string>Output device:</string></property></widget></item>
+                    <item row="4" column="1"><widget class="QComboBox" name="outputCombo" /></item>
+                    <item row="4" column="2"><widget class="QPushButton" name="refreshOutput"><property name="text"><string>Refresh</string></property></widget></item>
+
+                    <item row="5" column="0" colspan="3">
+                      <widget class="QLabel" name="deviceInfo">
+                        <property name="text"><string>—</string></property>
+                        <property name="wordWrap"><bool>true</bool></property>
+                      </widget>
+                    </item>
+
+
+
+                    <item row="99" column="0" colspan="3">
+                      <spacer name="verticalSpacerForAudio">
+                        <property name="orientation">
+                          <enum>Qt::Vertical</enum>
+                        </property>
+                      </spacer>
+                    </item>
+                  </layout>
+                </widget>
+
+                <widget class="QWidget" name="tabRecording">
+                  <attribute name="title"><string>Recording</string></attribute>
+                  <layout class="QGridLayout" name="gridRecording">
+                    <property name="horizontalSpacing"><number>12</number></property>
+                    <property name="verticalSpacing"><number>8</number></property>
+                    <property name="leftMargin"><number>6</number></property>
+                    <property name="topMargin"><number>6</number></property>
+                    <property name="rightMargin"><number>6</number></property>
+                    <property name="bottomMargin"><number>6</number></property>
+
+                    <item row="0" column="0"><widget class="QLabel" name="folderLbl"><property name="text"><string>Destination folder:</string></property></widget></item>
+                    <item row="0" column="1"><widget class="QLineEdit" name="folderEdit" /></item>
+                    <item row="0" column="2"><widget class="QPushButton" name="browseFolder"><property name="text"><string>Browse…</string></property></widget></item>
+
+                    <item row="1" column="0"><widget class="QLabel" name="maskLbl"><property name="text"><string>Filename mask:</string></property></widget></item>
+                    <item row="1" column="1" colspan="2"><widget class="QLineEdit" name="maskEdit" /></item>
+
+                    <item row="2" column="0"><widget class="QLabel" name="maxLbl"><property name="text"><string>Max file duration:</string></property></widget></item>
+                    <item row="2" column="1"><widget class="QSpinBox" name="maxMinutes"><property name="minimum"><number>1</number></property><property name="maximum"><number>720</number></property><property name="suffix"><string> min</string></property></widget></item>
+
+
+
+                    <item row="99" column="0" colspan="3">
+                      <spacer name="verticalSpacerForRecording">
+                        <property name="orientation">
+                          <enum>Qt::Vertical</enum>
+                        </property>
+                      </spacer>
+                    </item>
+                  </layout>
+                </widget>
+
+                <widget class="QWidget" name="tabCalibration">
+                  <attribute name="title"><string>Calibration</string></attribute>
+                  <layout class="QGridLayout" name="gridCalibration">
+                    <property name="horizontalSpacing"><number>12</number></property>
+                    <property name="verticalSpacing"><number>8</number></property>
+                    <property name="leftMargin"><number>6</number></property>
+                    <property name="topMargin"><number>6</number></property>
+                    <property name="rightMargin"><number>6</number></property>
+                    <property name="bottomMargin"><number>6</number></property>
+
+                    <item row="1" column="0"><widget class="QLabel" name="calibrationFolderLbl"><property name="text"><string>Calibration folder:</string></property></widget></item>
+                    <item row="1" column="1"><widget class="QLineEdit" name="calibrationFolderEdit" /></item>
+                    <item row="1" column="2"><widget class="QPushButton" name="browseCalibrationFolder"><property name="text"><string>Browse…</string></property></widget></item>
+
+                    <item row="2" column="0"><widget class="QLabel" name="FFTSize"><property name="text"><string>FFT Size:</string></property></widget></item>
+                    <item row="2" column="1" colspan="2"><widget class="QComboBox" name="fftSizeCombo" /></item>
+
+                    <item row="3" column="0"><widget class="QLabel" name="SmoothingDepthLbl"><property name="text"><string>Smoothing Depth:</string></property></widget></item>
+                    <item row="3" column="1" colspan="2"><widget class="QSpinBox" name="smoothingDepth"><property name="minimum"><number>0</number></property><property name="maximum"><number>10</number></property></widget></item>
+
+                    <item row="4" column="0"><widget class="QLabel" name="LowerProcessingFrequencyLbl"><property name="text"><string>Lower Processing Frequency:</string></property></widget></item>
+                    <item row="4" column="1" colspan="2"><widget class="QSpinBox" name="lowerProcessingFrequency"><property name="minimum"><number>0</number></property><property name="maximum"><number>1000</number></property></widget></item>
+
+                    <item row="5" column="0"><widget class="QLabel" name="SilenceLevelLbl"><property name="text"><string>Silence Level:</string></property></widget></item>
+                    <item row="5" column="1" colspan="2">
+                      <widget class="QDoubleSpinBox" name="silenceLevel">
+                        <property name="minimum"><double>0.0</double></property>
+                        <property name="maximum"><double>1.0</double></property><property name="value"><double>0.0</double></property>
+                        <property name="singleStep"><double>0.0000001</double></property>
+                      </widget>
+                    </item>
+
+
+                    <item row="99" column="0" colspan="3">
+                      <spacer name="verticalSpacerForCalibration">
+                        <property name="orientation">
+                          <enum>Qt::Vertical</enum>
+                        </property>
+                      </spacer>
+                    </item>
+                  </layout>
+                </widget>
+
+
+                <widget class="QWidget" name="tabStereoLimiter">
+                  <attribute name="title"><string>Stereo Limiter</string></attribute>
+                  <layout class="QGridLayout" name="gridStereoLimiter">
+                    <property name="horizontalSpacing"><number>12</number></property>
+                    <property name="verticalSpacing"><number>8</number></property>
+                    <property name="leftMargin"><number>6</number></property>
+                    <property name="topMargin"><number>6</number></property>
+                    <property name="rightMargin"><number>6</number></property>
+                    <property name="bottomMargin"><number>6</number></property>
+
+                    <item row="0" column="0"><widget class="QLabel" name="CeilingDbLbl"><property name="text"><string>Ceiling, dB:</string></property></widget></item>
+                    <item row="0" column="1" colspan="2">
+                      <widget class="QDoubleSpinBox" name="ceilingDb">
+                        <property name="minimum"><double>-20.0</double></property>
+                        <property name="maximum"><double>20.0</double></property><property name="value"><double>-0.1</double></property>
+                        <property name="singleStep"><double>0.1</double></property>
+                      </widget>
+                    </item>
+
+                    <item row="1" column="0"><widget class="QLabel" name="KneeDbLbl"><property name="text"><string>Knee, dB:</string></property></widget></item>
+                    <item row="1" column="1" colspan="2">
+                      <widget class="QDoubleSpinBox" name="kneeDb">
+                        <property name="minimum"><double>-20.0</double></property>
+                        <property name="maximum"><double>20.0</double></property><property name="value"><double>3.0</double></property>
+                        <property name="singleStep"><double>0.1</double></property>
+                      </widget>
+                    </item>
+
+                    <item row="2" column="0"><widget class="QLabel" name="LookaheadMs"><property name="text"><string>Lookahead, Ms:</string></property></widget></item>
+                    <item row="2" column="1" colspan="2">
+                      <widget class="QDoubleSpinBox" name="lookaheadMs">
+                        <property name="minimum"><double>0.0</double></property>
+                        <property name="maximum"><double>100.0</double></property><property name="value"><double>2.0</double></property>
+                        <property name="singleStep"><double>0.1</double></property>
+                      </widget>
+                    </item>
+
+                    <item row="3" column="0"><widget class="QLabel" name="AttackMs"><property name="text"><string>Attack, Ms:</string></property></widget></item>
+                    <item row="3" column="1" colspan="2">
+                      <widget class="QDoubleSpinBox" name="attackMs">
+                        <property name="minimum"><double>0.0</double></property>
+                        <property name="maximum"><double>100.0</double></property><property name="value"><double>0.0</double></property>
+                        <property name="singleStep"><double>0.1</double></property>
+                      </widget>
+                    </item>
+
+                    <item row="4" column="0"><widget class="QLabel" name="ReleaseMs"><property name="text"><string>Release, Ms:</string></property></widget></item>
+                    <item row="4" column="1" colspan="2">
+                      <widget class="QDoubleSpinBox" name="releaseMs">
+                        <property name="minimum"><double>0.0</double></property>
+                        <property name="maximum"><double>100.0</double></property><property name="value"><double>0.0</double></property>
+                        <property name="singleStep"><double>0.1</double></property>
+                      </widget>
+                    </item>
+
+
+                    <item row="99" column="0" colspan="3">
+                      <spacer name="verticalSpacerForStereoLimiter">
+                        <property name="orientation">
+                          <enum>Qt::Vertical</enum>
+                        </property>
+                      </spacer>
+                    </item>
+                  </layout>
+                </widget>
+
+              </widget>
+            </item>
+
+            <item>
+              <layout class="QHBoxLayout" name="bottomButtons">
+                <property name="leftMargin"><number>0</number></property>
+                <property name="topMargin"><number>0</number></property>
+                <property name="rightMargin"><number>0</number></property>
+                <property name="bottomMargin"><number>0</number></property>
+                <item><widget class="QPushButton" name="applyBtn"><property name="text"><string>Apply</string></property></widget></item>
+                <item>
+                  <spacer name="bbsp">
+                    <property name="orientation"><enum>Qt::Horizontal</enum></property>
+                    <property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property>
+                  </spacer>
+                </item>
+                <item><widget class="QPushButton" name="cancelBtn"><property name="text"><string>Cancel</string></property></widget></item>
+                <item><widget class="QPushButton" name="okBtn"><property name="text"><string>OK</string></property></widget></item>
+              </layout>
+            </item>
+
+          </layout>
+        </widget>
+      </item>
+
+    </layout>
+  </widget>
+
+  <resources />
+  <connections />
+  <customwidgets>
+    <customwidget>
+      <class>LevelProgressBar</class>
+      <extends>QWidget</extends>
+      <header>Widgets/LevelProgressBar.h</header>
+      <container>1</container>
+    </customwidget>
+    <customwidget>
+      <class>ThreeDLabel</class>
+      <extends>QWidget</extends>
+      <header>Widgets/ThreeDLabel.h</header>
+      <container>1</container>
+    </customwidget>
+  </customwidgets>
+</ui>

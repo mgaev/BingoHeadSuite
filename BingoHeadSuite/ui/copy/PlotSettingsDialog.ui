@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>PlotSettingsDialog</class>
+ <widget class="QDialog" name="PlotSettingsDialog">
+  <property name="windowTitle">
+   <string>Plot Settings</string>
+  </property>
+  <property name="styleSheet">
+    <string notr="true">
+      QDialog{background:#181818;color:#0ed145;border-radius:10px;}
+      QLabel{color:#0ed145;}
+      QGroupBox{border:1px solid #2a2a2a;border-radius:8px;margin-top:16px;padding-top:8px;}
+      QGroupBox::title{subcontrol-origin:margin;left:10px;padding:0 4px;color:#0ed145; font-size:18px; font-weight:bold}
+      QLineEdit,QDoubleSpinBox{background:#181818;color:#0ed145;border:1px solid #333;border-radius:6px;padding:4px;}
+      QCheckBox{spacing:8px;}
+      QCheckBox::indicator:checked{image:url(:/Checked.png);width:16px;height:16px;}
+      QCheckBox::indicator:unchecked{image:url(:/UnChecked.png);}
+      QPushButton{background:#181818;color:#0ed145;border:1px solid #333;border-radius:8px;padding:8px;}
+      QPushButton:hover{background:#303030;}
+      QPushButton:disabled{color:#4a4a4a;}
+      QComboBox QAbstractItemView {
+      background: #0f0f10;color: #0ed145;border: 1px solid #303030;outline: none;selection-background-color: #123b12;selection-color: #b6ffb6;}
+      QComboBox QAbstractItemView::item { padding: 4px 10px;height: 22px;}
+      QComboBox QAbstractItemView::item:selected { background:#123b12; color:#b6ffb6; }
+      QComboBox QAbstractItemView::item:hover    { background:#1a471a; }
+      QComboBox QAbstractItemView QScrollBar:vertical { background:#0f0f10; width:10px; margin:0; }
+      QComboBox QAbstractItemView QScrollBar::handle:vertical { background:#2a2a2a; min-height:24px; border-radius:4px; }
+      QComboBox QAbstractItemView QScrollBar::add-line:vertical,
+      QComboBox QAbstractItemView QScrollBar::sub-line:vertical { height:0; }
+    </string>
+  </property>
+
+  <layout class="QVBoxLayout" name="vMain">
+   <property name="leftMargin"><number>10</number></property>
+   <property name="topMargin"><number>10</number></property>
+   <property name="rightMargin"><number>10</number></property>
+   <property name="bottomMargin"><number>10</number></property>
+   <property name="spacing"><number>10</number></property>
+
+   <item>
+    <layout class="QHBoxLayout" name="hTop">
+     <property name="spacing"><number>10</number></property>
+
+     <!-- X -->
+     <item>
+      <widget class="QGroupBox" name="grpX">
+       <property name="title"><string>Horizontal axis (X)</string></property>
+       <layout class="QGridLayout" name="gridX">
+        <property name="leftMargin"><number>8</number></property>
+        <property name="topMargin"><number>8</number></property>
+        <property name="rightMargin"><number>8</number></property>
+        <property name="bottomMargin"><number>8</number></property>
+        <property name="horizontalSpacing"><number>8</number></property>
+        <property name="verticalSpacing"><number>6</number></property>
+
+        <item row="0" column="0" colspan="3">
+         <widget class="QCheckBox" name="chkAutoX">
+          <property name="text"><string>Auto (fit curves)</string></property>
+          <property name="checked"><bool>true</bool></property>
+         </widget>
+        </item>
+
+        <item row="1" column="0">
+         <widget class="QLabel" name="lblMinX"><property name="text"><string>Min:</string></property></widget>
+        </item>
+        <item row="1" column="1" colspan="2">
+         <widget class="QDoubleSpinBox" name="spinMinX">
+          <property name="decimals"><number>6</number></property>
+          <property name="minimum"><double>-1e+12</double></property>
+          <property name="maximum"><double>1e+12</double></property>
+          <property name="value"><double>0.0</double></property>
+          <property name="enabled"><bool>false</bool></property>
+         </widget>
+        </item>
+
+        <item row="2" column="0">
+         <widget class="QLabel" name="lblMaxX"><property name="text"><string>Max:</string></property></widget>
+        </item>
+        <item row="2" column="1" colspan="2">
+         <widget class="QDoubleSpinBox" name="spinMaxX">
+          <property name="decimals"><number>6</number></property>
+          <property name="minimum"><double>-1e+12</double></property>
+          <property name="maximum"><double>1e+12</double></property>
+          <property name="value"><double>1.0</double></property>
+          <property name="enabled"><bool>false</bool></property>
+         </widget>
+        </item>
+
+
+        <item row="3" column="0" colspan="3">
+         <widget class="QCheckBox" name="chkShowHorizontalGrid">
+          <property name="text"><string>Show grid lines</string></property>
+          <property name="checked"><bool>true</bool></property>
+         </widget>
+        </item>
+        <item row="4" column="0" colspan="3">
+         <widget class="QCheckBox" name="chkShowHorizontalTick">
+          <property name="text"><string>Show tick</string></property>
+          <property name="checked"><bool>true</bool></property>
+         </widget>
+        </item>
+
+
+       </layout>
+      </widget>
+     </item>
+
+     <!-- Y -->
+     <item>
+      <widget class="QGroupBox" name="grpY">
+       <property name="title"><string>Vertical axis (Y)</string></property>
+       <layout class="QGridLayout" name="gridY">
+        <property name="leftMargin"><number>8</number></property>
+        <property name="topMargin"><number>8</number></property>
+        <property name="rightMargin"><number>8</number></property>
+        <property name="bottomMargin"><number>8</number></property>
+        <property name="horizontalSpacing"><number>8</number></property>
+        <property name="verticalSpacing"><number>6</number></property>
+
+        <item row="0" column="0" colspan="3">
+         <widget class="QCheckBox" name="chkAutoY">
+          <property name="text"><string>Auto (fit curves)</string></property>
+          <property name="checked"><bool>true</bool></property>
+         </widget>
+        </item>
+
+        <item row="1" column="0">
+         <widget class="QLabel" name="lblMinY"><property name="text"><string>Min:</string></property></widget>
+        </item>
+        <item row="1" column="1" colspan="2">
+         <widget class="QDoubleSpinBox" name="spinMinY">
+          <property name="decimals"><number>6</number></property>
+          <property name="minimum"><double>-1e+12</double></property>
+          <property name="maximum"><double>1e+12</double></property>
+          <property name="value"><double>0.0</double></property>
+          <property name="enabled"><bool>false</bool></property>
+         </widget>
+        </item>
+
+        <item row="2" column="0">
+         <widget class="QLabel" name="lblMaxY"><property name="text"><string>Max:</string></property></widget>
+        </item>
+        <item row="2" column="1" colspan="2">
+         <widget class="QDoubleSpinBox" name="spinMaxY">
+          <property name="decimals"><number>6</number></property>
+          <property name="minimum"><double>-1e+12</double></property>
+          <property name="maximum"><double>1e+12</double></property>
+          <property name="value"><double>1.0</double></property>
+          <property name="enabled"><bool>false</bool></property>
+         </widget>
+        </item>
+
+        <item row="3" column="0" colspan="3">
+         <widget class="QCheckBox" name="chkShowVerticalGrid">
+          <property name="text"><string>Show grid lines</string></property>
+          <property name="checked"><bool>true</bool></property>
+         </widget>
+        </item>
+
+        <item row="4" column="0" colspan="3">
+         <widget class="QCheckBox" name="chkShowVerticalTick">
+          <property name="text"><string>Show tick</string></property>
+          <property name="checked"><bool>true</bool></property>
+         </widget>
+        </item>
+
+       </layout>
+      </widget>
+     </item>
+    </layout>
+   </item>
+
+   <item>
+    <widget class="QGroupBox" name="grpGraphicalDetails">
+     <property name="title"><string>Graphical Details</string></property>
+     <layout class="QVBoxLayout" name="hGrid">
+      <property name="leftMargin"><number>8</number></property>
+      <property name="topMargin"><number>8</number></property>
+      <property name="rightMargin"><number>8</number></property>
+      <property name="bottomMargin"><number>8</number></property>
+      <item>
+       <widget class="QCheckBox" name="chkShowLegend">
+        <property name="text"><string>Show Legend</string></property>
+        <property name="checked"><bool>true</bool></property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QCheckBox" name="chkAntialias">
+        <property name="text"><string>Antialias</string></property>
+        <property name="checked"><bool>true</bool></property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+
+   <item>
+    <layout class="QHBoxLayout" name="hBtns">
+     <property name="leftMargin"><number>0</number></property>
+     <property name="topMargin"><number>0</number></property>
+     <property name="rightMargin"><number>0</number></property>
+     <property name="bottomMargin"><number>0</number></property>
+     <item><spacer name="sp2"><property name="orientation"><enum>Qt::Horizontal</enum></property></spacer></item>
+     <item><widget class="QPushButton" name="btnOk"><property name="text"><string>OK</string></property></widget></item>
+     <item><widget class="QPushButton" name="btnCancel"><property name="text"><string>Cancel</string></property></widget></item>
+    </layout>
+   </item>
+
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

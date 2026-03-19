@@ -1,0 +1,448 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Source Files\common">
+      <UniqueIdentifier>{44c2a7f9-5a8e-40b9-9c6a-7cc62df8228a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\hostapi">
+      <UniqueIdentifier>{f0113850-ca08-4081-9905-11535fe43e0c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\hostapi\dsound">
+      <UniqueIdentifier>{e2dd6b14-b796-4169-b7f7-3089ba9bdf12}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\hostapi\skeleton">
+      <UniqueIdentifier>{fe6b48cb-83f6-412e-ba89-36efd0660e78}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\hostapi\wasapi">
+      <UniqueIdentifier>{77c6fe44-0ae9-4db7-af44-2b057ff76dd9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\hostapi\wdmks">
+      <UniqueIdentifier>{9771d887-de2b-4b31-9136-b2da0331ee7d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\hostapi\wmme">
+      <UniqueIdentifier>{4d19b9b0-a996-4b80-b98b-08a3a4232bf7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\os">
+      <UniqueIdentifier>{9daf6ff0-6b2a-481b-86f8-ce1933a83097}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\os\win">
+      <UniqueIdentifier>{978ea35b-3b4c-4784-bcf8-c3ee3e7651a9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\hostapi\wasapi\mingw-include">
+      <UniqueIdentifier>{1c298eda-9004-41d6-9d1b-5e5c344555bd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\hostapi\alsa">
+      <UniqueIdentifier>{0c337eb7-b926-4029-bfaf-2d9c12031379}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\hostapi\asihpi">
+      <UniqueIdentifier>{97d5b002-5ec6-4b64-a957-4f6259177ef8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\hostapi\asio">
+      <UniqueIdentifier>{06d5e40d-738a-4cb2-85ad-740fbfc4db34}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\hostapi\coreaudio">
+      <UniqueIdentifier>{52d1347f-c75f-4796-b053-167af25c6263}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\hostapi\jack">
+      <UniqueIdentifier>{9c17a8f8-d3dc-4192-a1e1-3977af8ecd03}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\hostapi\oss">
+      <UniqueIdentifier>{fd147e8b-926e-4557-95ec-f8438682a77f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\asiosdk">
+      <UniqueIdentifier>{541b7dfd-fbe7-4088-b25f-e72ff78d7b68}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\asiosdk\common">
+      <UniqueIdentifier>{8c754c88-e4e2-4d6a-ba39-ed09ff1ea2fc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\asiosdk\driver">
+      <UniqueIdentifier>{67fba9f5-72c4-4bea-855c-01935f24e8bf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\asiosdk\host">
+      <UniqueIdentifier>{33d0b957-ab1c-4cdb-92f3-6b97b4f95b4e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\asiosdk\host\pc">
+      <UniqueIdentifier>{1f17d682-f214-4782-80ab-50c11292f7b2}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\os\win\pa_win_coinitialize.h">
+      <Filter>Source Files\os\win</Filter>
+    </ClInclude>
+    <ClInclude Include="src\os\win\pa_win_wdmks_utils.h">
+      <Filter>Source Files\os\win</Filter>
+    </ClInclude>
+    <ClInclude Include="src\os\win\pa_x86_plain_converters.h">
+      <Filter>Source Files\os\win</Filter>
+    </ClInclude>
+    <ClInclude Include="src\hostapi\dsound\pa_win_ds_dynlink.h">
+      <Filter>Source Files\hostapi\dsound</Filter>
+    </ClInclude>
+    <ClInclude Include="src\common\pa_allocation.h">
+      <Filter>Source Files\common</Filter>
+    </ClInclude>
+    <ClInclude Include="src\common\pa_converters.h">
+      <Filter>Source Files\common</Filter>
+    </ClInclude>
+    <ClInclude Include="src\common\pa_cpuload.h">
+      <Filter>Source Files\common</Filter>
+    </ClInclude>
+    <ClInclude Include="src\common\pa_debugprint.h">
+      <Filter>Source Files\common</Filter>
+    </ClInclude>
+    <ClInclude Include="src\common\pa_dither.h">
+      <Filter>Source Files\common</Filter>
+    </ClInclude>
+    <ClInclude Include="src\common\pa_endianness.h">
+      <Filter>Source Files\common</Filter>
+    </ClInclude>
+    <ClInclude Include="src\common\pa_hostapi.h">
+      <Filter>Source Files\common</Filter>
+    </ClInclude>
+    <ClInclude Include="src\common\pa_memorybarrier.h">
+      <Filter>Source Files\common</Filter>
+    </ClInclude>
+    <ClInclude Include="src\common\pa_process.h">
+      <Filter>Source Files\common</Filter>
+    </ClInclude>
+    <ClInclude Include="src\common\pa_ringbuffer.h">
+      <Filter>Source Files\common</Filter>
+    </ClInclude>
+    <ClInclude Include="src\common\pa_stream.h">
+      <Filter>Source Files\common</Filter>
+    </ClInclude>
+    <ClInclude Include="src\common\pa_trace.h">
+      <Filter>Source Files\common</Filter>
+    </ClInclude>
+    <ClInclude Include="src\common\pa_types.h">
+      <Filter>Source Files\common</Filter>
+    </ClInclude>
+    <ClInclude Include="src\common\pa_util.h">
+      <Filter>Source Files\common</Filter>
+    </ClInclude>
+    <ClInclude Include="include\pa_jack.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="include\pa_linux_alsa.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="include\pa_mac_core.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="include\pa_win_ds.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="include\pa_win_wasapi.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="include\pa_win_waveformat.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="include\pa_win_wdmks.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="include\pa_win_wmme.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="include\PortAudio.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="src\common\pa_gitrevision.h">
+      <Filter>Source Files\common</Filter>
+    </ClInclude>
+    <ClInclude Include="src\hostapi\wasapi\mingw-include\audioclient.h">
+      <Filter>Source Files\hostapi\wasapi\mingw-include</Filter>
+    </ClInclude>
+    <ClInclude Include="src\hostapi\wasapi\mingw-include\AudioSessionTypes.h">
+      <Filter>Source Files\hostapi\wasapi\mingw-include</Filter>
+    </ClInclude>
+    <ClInclude Include="src\hostapi\wasapi\mingw-include\devicetopology.h">
+      <Filter>Source Files\hostapi\wasapi\mingw-include</Filter>
+    </ClInclude>
+    <ClInclude Include="src\hostapi\wasapi\mingw-include\endpointvolume.h">
+      <Filter>Source Files\hostapi\wasapi\mingw-include</Filter>
+    </ClInclude>
+    <ClInclude Include="src\hostapi\wasapi\mingw-include\functiondiscoverykeys.h">
+      <Filter>Source Files\hostapi\wasapi\mingw-include</Filter>
+    </ClInclude>
+    <ClInclude Include="src\hostapi\wasapi\mingw-include\functiondiscoverykeys_devpkey.h">
+      <Filter>Source Files\hostapi\wasapi\mingw-include</Filter>
+    </ClInclude>
+    <ClInclude Include="src\hostapi\wasapi\mingw-include\ks.h">
+      <Filter>Source Files\hostapi\wasapi\mingw-include</Filter>
+    </ClInclude>
+    <ClInclude Include="src\hostapi\wasapi\mingw-include\ksguid.h">
+      <Filter>Source Files\hostapi\wasapi\mingw-include</Filter>
+    </ClInclude>
+    <ClInclude Include="src\hostapi\wasapi\mingw-include\ksmedia.h">
+      <Filter>Source Files\hostapi\wasapi\mingw-include</Filter>
+    </ClInclude>
+    <ClInclude Include="src\hostapi\wasapi\mingw-include\ksproxy.h">
+      <Filter>Source Files\hostapi\wasapi\mingw-include</Filter>
+    </ClInclude>
+    <ClInclude Include="src\hostapi\wasapi\mingw-include\ksuuids.h">
+      <Filter>Source Files\hostapi\wasapi\mingw-include</Filter>
+    </ClInclude>
+    <ClInclude Include="src\hostapi\wasapi\mingw-include\mmdeviceapi.h">
+      <Filter>Source Files\hostapi\wasapi\mingw-include</Filter>
+    </ClInclude>
+    <ClInclude Include="src\hostapi\wasapi\mingw-include\PropIdl.h">
+      <Filter>Source Files\hostapi\wasapi\mingw-include</Filter>
+    </ClInclude>
+    <ClInclude Include="src\hostapi\wasapi\mingw-include\propkey.h">
+      <Filter>Source Files\hostapi\wasapi\mingw-include</Filter>
+    </ClInclude>
+    <ClInclude Include="src\hostapi\wasapi\mingw-include\propkeydef.h">
+      <Filter>Source Files\hostapi\wasapi\mingw-include</Filter>
+    </ClInclude>
+    <ClInclude Include="src\hostapi\wasapi\mingw-include\propsys.h">
+      <Filter>Source Files\hostapi\wasapi\mingw-include</Filter>
+    </ClInclude>
+    <ClInclude Include="src\hostapi\wasapi\mingw-include\rpcsal.h">
+      <Filter>Source Files\hostapi\wasapi\mingw-include</Filter>
+    </ClInclude>
+    <ClInclude Include="src\hostapi\wasapi\mingw-include\sal.h">
+      <Filter>Source Files\hostapi\wasapi\mingw-include</Filter>
+    </ClInclude>
+    <ClInclude Include="src\hostapi\wasapi\mingw-include\sdkddkver.h">
+      <Filter>Source Files\hostapi\wasapi\mingw-include</Filter>
+    </ClInclude>
+    <ClInclude Include="src\hostapi\wasapi\mingw-include\ShTypes.h">
+      <Filter>Source Files\hostapi\wasapi\mingw-include</Filter>
+    </ClInclude>
+    <ClInclude Include="src\hostapi\wasapi\mingw-include\structuredquery.h">
+      <Filter>Source Files\hostapi\wasapi\mingw-include</Filter>
+    </ClInclude>
+    <ClInclude Include="src\hostapi\wasapi\mingw-include\winapifamily.h">
+      <Filter>Source Files\hostapi\wasapi\mingw-include</Filter>
+    </ClInclude>
+    <ClInclude Include="asiosdk\common\asio.h">
+      <Filter>Source Files\asiosdk\common</Filter>
+    </ClInclude>
+    <ClInclude Include="asiosdk\common\asiodrvr.h">
+      <Filter>Source Files\asiosdk\common</Filter>
+    </ClInclude>
+    <ClInclude Include="asiosdk\common\asiosys.h">
+      <Filter>Source Files\asiosdk\common</Filter>
+    </ClInclude>
+    <ClInclude Include="asiosdk\common\combase.h">
+      <Filter>Source Files\asiosdk\common</Filter>
+    </ClInclude>
+    <ClInclude Include="asiosdk\common\iasiodrv.h">
+      <Filter>Source Files\asiosdk\common</Filter>
+    </ClInclude>
+    <ClInclude Include="asiosdk\common\wxdebug.h">
+      <Filter>Source Files\asiosdk\common</Filter>
+    </ClInclude>
+    <ClInclude Include="asiosdk\driver\asiosmpl.h">
+      <Filter>Source Files\asiosdk\driver</Filter>
+    </ClInclude>
+    <ClInclude Include="asiosdk\host\asiodrivers.h">
+      <Filter>Source Files\asiosdk\host</Filter>
+    </ClInclude>
+    <ClInclude Include="asiosdk\host\ginclude.h">
+      <Filter>Source Files\asiosdk\host</Filter>
+    </ClInclude>
+    <ClInclude Include="asiosdk\host\pc\asiolist.h">
+      <Filter>Source Files\asiosdk\host\pc</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\os\win\pa_win_coinitialize.c">
+      <Filter>Source Files\os\win</Filter>
+    </ClCompile>
+    <ClCompile Include="src\os\win\pa_win_hostapis.c">
+      <Filter>Source Files\os\win</Filter>
+    </ClCompile>
+    <ClCompile Include="src\os\win\pa_win_util.c">
+      <Filter>Source Files\os\win</Filter>
+    </ClCompile>
+    <ClCompile Include="src\os\win\pa_win_waveformat.c">
+      <Filter>Source Files\os\win</Filter>
+    </ClCompile>
+    <ClCompile Include="src\os\win\pa_win_wdmks_utils.c">
+      <Filter>Source Files\os\win</Filter>
+    </ClCompile>
+    <ClCompile Include="src\os\win\pa_x86_plain_converters.c">
+      <Filter>Source Files\os\win</Filter>
+    </ClCompile>
+    <ClCompile Include="src\hostapi\dsound\pa_win_ds.c">
+      <Filter>Source Files\hostapi\dsound</Filter>
+    </ClCompile>
+    <ClCompile Include="src\hostapi\dsound\pa_win_ds_dynlink.c">
+      <Filter>Source Files\hostapi\dsound</Filter>
+    </ClCompile>
+    <ClCompile Include="src\hostapi\wmme\pa_win_wmme.c">
+      <Filter>Source Files\hostapi\wmme</Filter>
+    </ClCompile>
+    <ClCompile Include="src\hostapi\wdmks\pa_win_wdmks.c">
+      <Filter>Source Files\hostapi\wdmks</Filter>
+    </ClCompile>
+    <ClCompile Include="src\hostapi\wasapi\pa_win_wasapi.c">
+      <Filter>Source Files\hostapi\wasapi</Filter>
+    </ClCompile>
+    <ClCompile Include="src\hostapi\skeleton\pa_hostapi_skeleton.c">
+      <Filter>Source Files\hostapi\skeleton</Filter>
+    </ClCompile>
+    <ClCompile Include="src\common\pa_allocation.c">
+      <Filter>Source Files\common</Filter>
+    </ClCompile>
+    <ClCompile Include="src\common\pa_converters.c">
+      <Filter>Source Files\common</Filter>
+    </ClCompile>
+    <ClCompile Include="src\common\pa_cpuload.c">
+      <Filter>Source Files\common</Filter>
+    </ClCompile>
+    <ClCompile Include="src\common\pa_debugprint.c">
+      <Filter>Source Files\common</Filter>
+    </ClCompile>
+    <ClCompile Include="src\common\pa_dither.c">
+      <Filter>Source Files\common</Filter>
+    </ClCompile>
+    <ClCompile Include="src\common\pa_front.c">
+      <Filter>Source Files\common</Filter>
+    </ClCompile>
+    <ClCompile Include="src\common\pa_process.c">
+      <Filter>Source Files\common</Filter>
+    </ClCompile>
+    <ClCompile Include="src\common\pa_ringbuffer.c">
+      <Filter>Source Files\common</Filter>
+    </ClCompile>
+    <ClCompile Include="src\common\pa_stream.c">
+      <Filter>Source Files\common</Filter>
+    </ClCompile>
+    <ClCompile Include="src\common\pa_trace.c">
+      <Filter>Source Files\common</Filter>
+    </ClCompile>
+    <ClCompile Include="asiosdk\common\asio.cpp">
+      <Filter>Source Files\asiosdk\common</Filter>
+    </ClCompile>
+    <ClCompile Include="asiosdk\common\asiodrvr.cpp">
+      <Filter>Source Files\asiosdk\common</Filter>
+    </ClCompile>
+    <ClCompile Include="asiosdk\common\combase.cpp">
+      <Filter>Source Files\asiosdk\common</Filter>
+    </ClCompile>
+    <ClCompile Include="asiosdk\common\debugmessage.cpp">
+      <Filter>Source Files\asiosdk\common</Filter>
+    </ClCompile>
+    <ClCompile Include="asiosdk\common\dllentry.cpp">
+      <Filter>Source Files\asiosdk\common</Filter>
+    </ClCompile>
+    <ClCompile Include="asiosdk\common\register.cpp">
+      <Filter>Source Files\asiosdk\common</Filter>
+    </ClCompile>
+    <ClCompile Include="asiosdk\host\asiodrivers.cpp">
+      <Filter>Source Files\asiosdk\host</Filter>
+    </ClCompile>
+    <ClCompile Include="asiosdk\host\pc\asiolist.cpp">
+      <Filter>Source Files\asiosdk\host\pc</Filter>
+    </ClCompile>
+    <ClCompile Include="asiosdk\driver\asiosmpl.cpp">
+      <Filter>Source Files\asiosdk\driver</Filter>
+    </ClCompile>
+    <ClCompile Include="asiosdk\driver\macnanosecs.cpp">
+      <Filter>Source Files\asiosdk\driver</Filter>
+    </ClCompile>
+    <ClCompile Include="asiosdk\driver\mactimer.cpp">
+      <Filter>Source Files\asiosdk\driver</Filter>
+    </ClCompile>
+    <ClCompile Include="asiosdk\driver\makesamp.cpp">
+      <Filter>Source Files\asiosdk\driver</Filter>
+    </ClCompile>
+    <ClCompile Include="asiosdk\driver\wintimer.cpp">
+      <Filter>Source Files\asiosdk\driver</Filter>
+    </ClCompile>
+    <ClCompile Include="src\hostapi\asio\pa_asio.cpp">
+      <Filter>Source Files\hostapi\asio</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="portaudio.def">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="ReadMe.txt">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="src\SConscript">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="include\pa_asio.h">
+      <Filter>Header Files</Filter>
+    </None>
+    <None Include="src\hostapi\alsa\pa_linux_alsa.c">
+      <Filter>Source Files\hostapi\alsa</Filter>
+    </None>
+    <None Include="src\hostapi\asihpi\pa_linux_asihpi.c">
+      <Filter>Source Files\hostapi\asihpi</Filter>
+    </None>
+    <None Include="src\hostapi\asio\Callback_adaptation_.pdf">
+      <Filter>Source Files\hostapi\asio</Filter>
+    </None>
+    <None Include="src\hostapi\asio\Pa_ASIO.pdf">
+      <Filter>Source Files\hostapi\asio</Filter>
+    </None>
+    <None Include="src\hostapi\coreaudio\pa_mac_core_utilities.h">
+      <Filter>Source Files\hostapi\coreaudio</Filter>
+    </None>
+    <None Include="src\hostapi\jack\pa_jack.c">
+      <Filter>Source Files\hostapi\jack</Filter>
+    </None>
+    <None Include="src\hostapi\oss\recplay.c">
+      <Filter>Source Files\hostapi\oss</Filter>
+    </None>
+    <None Include="src\hostapi\coreaudio\pa_mac_core_blocking.h">
+      <Filter>Header Files</Filter>
+    </None>
+    <None Include="src\hostapi\coreaudio\pa_mac_core_internal.h">
+      <Filter>Header Files</Filter>
+    </None>
+    <None Include="src\hostapi\coreaudio\pa_mac_core.c">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="src\hostapi\coreaudio\pa_mac_core_blocking.c">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="src\hostapi\coreaudio\pa_mac_core_utilities.c">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="src\hostapi\oss\pa_unix_oss.c">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="src\hostapi\asio\ASIO-README.txt" />
+    <None Include="src\hostapi\coreaudio\notes.txt" />
+    <None Include="src\hostapi\oss\low_latency_tip.txt" />
+    <None Include="asiosdk\driver\asiosample.def">
+      <Filter>Source Files\asiosdk\driver</Filter>
+    </None>
+    <None Include="src\hostapi\asio\iasiothiscallresolver.cpp">
+      <Filter>Source Files\hostapi\asio</Filter>
+    </None>
+    <None Include="src\hostapi\asio\iasiothiscallresolver.h">
+      <Filter>Source Files\hostapi\asio</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="src\hostapi\skeleton\README.txt">
+      <Filter>Source Files\hostapi\skeleton</Filter>
+    </Text>
+    <Text Include="src\hostapi\wasapi\readme.txt">
+      <Filter>Source Files\hostapi\wasapi</Filter>
+    </Text>
+    <Text Include="src\hostapi\wdmks\readme.txt">
+      <Filter>Source Files\hostapi\wdmks</Filter>
+    </Text>
+  </ItemGroup>
+</Project>

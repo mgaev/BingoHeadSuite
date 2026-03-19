@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ui version="4.0">
+  <class>CalibrationBrowserView</class>
+  <widget class="QWidget" name="CalibrationBrowserView">
+    <property name="windowTitle">
+      <string>Calibration Analyzer</string>
+    </property>
+    <property name="styleSheet">
+      <string notr="true">
+        QWidget#CalibrationBrowserView{background-color:#181818;color:#0ed145;border-radius:10px;}
+        QFrame#frameRoot{background-color:#181818;color:#0ed145;border:1px solid #333;border-radius:10px;}
+        QLabel{color:#0ed145;}
+        QLineEdit,QComboBox,QSpinBox,QCheckBox,QRadioButton,QListWidget{background:#181818;color:#0ed145;border:1px solid #333;border-radius:6px;padding:4px;}
+        QSlider::groove:horizontal{height:6px;background:#1f1f1f;border-radius:3px;}
+        QSlider::handle:horizontal{image:url(:/SliderPointer.png);width:16px;height:16px;margin:-5px 0;}
+        QPushButton{background:#181818;color:#0ed145;border:1px solid #333;border-radius:8px;padding:8px;}
+        QPushButton:hover{background:#505050;}
+        QPushButton:disabled{color:#4a4a4a;}
+        QDoubleSpinBox::indicator:checked{image:url(:/Checked.png);width:16px;height:16px;}
+        QDoubleSpinBox::indicator:unchecked{image:url(:/UnChecked.png);}
+        QRadioButton::indicator:checked{image:url(:/RadioChecked.png);width:16px;height:16px;}
+        QRadioButton::indicator:unchecked{image:url(:/RadioUnChecked.png);}
+        QTabWidget::pane{border-top:none;background-color:#181818;color:#0ed145;border-radius:10px;}
+        QTabBar::tab{background-color:#181818;border-bottom:none;color:#0ed145;border:1px solid #333;border-radius:8px;padding:8px;}
+        QTabBar::tab:selected{background-color:#303030;color:#0ed145;border:1px solid #333;border-radius:8px;padding:8px;}
+        QTabBar::tab:hover{background-color:#505050;color:#0ed145;border:1px solid #333;border-radius:8px;padding:8px;}
+        QToolButton {
+        background: #181818;
+        color: #0ed145;
+        border: 1px solid #333;
+        border-radius: 6px;
+        padding: 3px 6px;
+        }
+        QToolButton:hover { background: #505050; }
+        #titleBar {
+        background:#181818;
+        border-radius:10px 10px 0 0;
+        padding:4px 6px;
+        }
+        #titleLabel {
+        background:#181818;
+        color:#0ed145;
+        font-weight:bold;
+        }
+        QListWidget::item:selected { background:#123b12; color:#b6ffb6; }
+        QListView::indicator { width:14px; height:14px; }
+        QListView::indicator:unchecked { image:url(:/UnChecked.png); }
+        QListView::indicator:checked   { image:url(:/Checked.png); }
+
+        QComboBox QAbstractItemView {
+        background: #0f0f10;color: #0ed145;border: 1px solid #303030;outline: none;selection-background-color: #123b12;selection-color: #b6ffb6;}
+        QComboBox QAbstractItemView::item { padding: 4px 10px;height: 22px;}
+        QComboBox QAbstractItemView::item:selected { background:#123b12; color:#b6ffb6; }
+        QComboBox QAbstractItemView::item:hover    { background:#1a471a; }
+        QComboBox QAbstractItemView QScrollBar:vertical { background:#0f0f10; width:10px; margin:0; }
+        QComboBox QAbstractItemView QScrollBar::handle:vertical { background:#2a2a2a; min-height:24px; border-radius:4px; }
+        QComboBox QAbstractItemView QScrollBar::add-line:vertical,
+        QComboBox QAbstractItemView QScrollBar::sub-line:vertical { height:0; }
+      </string>
+    </property>
+
+    <layout class="QVBoxLayout" name="mainLayout">
+      <property name="leftMargin"><number>18</number></property>
+      <property name="topMargin"><number>18</number></property>
+      <property name="rightMargin"><number>18</number></property>
+      <property name="bottomMargin"><number>18</number></property>
+      <property name="spacing"><number>18</number></property>
+
+      <item>
+        <widget class="QFrame" name="frameRoot">
+          <property name="frameShape"><enum>QFrame::NoFrame</enum></property>
+          <layout class="QVBoxLayout" name="frameLayout">
+            <property name="leftMargin"><number>12</number></property>
+            <property name="topMargin"><number>12</number></property>
+            <property name="rightMargin"><number>12</number></property>
+            <property name="bottomMargin"><number>12</number></property>
+            <property name="spacing"><number>8</number></property>
+
+
+
+            <!-- Заголовок -->
+            <item>
+              <widget class="QWidget" name="titleBar">
+                <layout class="QHBoxLayout" name="titleLayout">
+                  <property name="leftMargin"><number>8</number></property>
+                  <property name="topMargin"><number>4</number></property>
+                  <property name="rightMargin"><number>8</number></property>
+                  <property name="bottomMargin"><number>4</number></property>
+                  <item>
+                    <spacer name="spacerL">
+                      <property name="orientation"><enum>Qt::Horizontal</enum></property>
+                      <property name="sizeHint" stdset="0"><size><width>20</width><height>10</height></size></property>
+                    </spacer>
+                  </item>
+                  <item>
+                    <widget class="QLabel" name="titleLabel">
+                      <property name="text"><string>Calibration Analyzer</string></property>
+                      <property name="alignment"><set>Qt::AlignCenter</set></property>
+                      <property name="font"><font><bold>true</bold></font></property>
+                    </widget>
+                  </item>
+                  <item>
+                    <spacer name="spacerR">
+                      <property name="orientation"><enum>Qt::Horizontal</enum></property>
+                      <property name="sizeHint" stdset="0"><size><width>20</width><height>10</height></size></property>
+                    </spacer>
+                  </item>
+                  <item>
+                    <widget class="QToolButton" name="btnMin">
+                      <property name="text"><string>–</string></property>
+                      <property name="toolTip"><string>Minimize</string></property>
+                    </widget>
+                  </item>
+                  <item>
+                    <widget class="QToolButton" name="btnClose">
+                      <property name="text"><string>×</string></property>
+                      <property name="toolTip"><string>Close</string></property>
+                    </widget>
+                  </item>
+                </layout>
+              </widget>
+            </item>
+
+            <!-- Контент -->
+            <item>
+              <layout class="QHBoxLayout" name="contentLayout">
+                <property name="spacing"><number>10</number></property>
+
+                <!-- Левая колонка -->
+                <item>
+                  <widget class="QSplitter" name="leftSplitter">
+                    <property name="orientation"><enum>Qt::Vertical</enum></property>
+                    <widget class="QListWidget" name="listCalibrations">
+                      <property name="selectionMode"><enum>QAbstractItemView::SingleSelection</enum></property>
+                      <property name="alternatingRowColors"><bool>true</bool></property>
+                    </widget>
+                    <widget class="CalibrationDetailsPanel" name="detailsPanel" />
+                  </widget>
+                </item>
+
+                <!-- Правая колонка -->
+                <item>
+                  <widget class="QWidget" name="rightPane">
+                    <layout class="QVBoxLayout" name="rightLayout">
+                      <property name="leftMargin"><number>0</number></property>
+                      <property name="topMargin"><number>0</number></property>
+                      <property name="rightMargin"><number>0</number></property>
+                      <property name="bottomMargin"><number>0</number></property>
+                      <property name="spacing"><number>6</number></property>
+
+                      <item>
+                        <widget class="CalibrationChartWidget" name="chartWidget" />
+                      </item>
+
+                      <item>
+                        <layout class="QHBoxLayout" name="bottomBar">
+                          <property name="leftMargin"><number>0</number></property>
+                          <property name="topMargin"><number>0</number></property>
+                          <property name="rightMargin"><number>0</number></property>
+                          <property name="bottomMargin"><number>0</number></property>
+                          <!-- отступ слева, чтобы выровнять с началом области графика -->
+                          <item>
+                            <spacer name="bottomLeftOffset">
+                              <property name="orientation"><enum>Qt::Horizontal</enum></property>
+                              <property name="sizeType"><enum>QSizePolicy::Fixed</enum></property>
+                              <property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property>
+                            </spacer>
+                          </item>
+                          <item>
+                            <widget class="QLabel" name="labelGraphType">
+                              <property name="text"><string>Graph type:</string></property>
+                            </widget>
+                          </item>
+                          <item>
+                            <widget class="QComboBox" name="graphTypeCombo" />
+                          </item>
+                          <item>
+                            <spacer name="hspc">
+                              <property name="orientation"><enum>Qt::Horizontal</enum></property>
+                              <property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property>
+                            </spacer>
+                          </item>
+                        </layout>
+                      </item>
+
+                    </layout>
+                  </widget>
+                </item>
+
+              </layout>
+            </item>
+
+
+
+          </layout>
+        </widget>
+      </item>
+
+    </layout>
+  </widget>
+
+  <resources />
+  <connections />
+  <customwidgets>
+    <customwidget>
+      <class>LevelProgressBar</class>
+      <extends>QWidget</extends>
+      <header>Widgets/LevelProgressBar.h</header>
+      <container>1</container>
+    </customwidget>
+    <customwidget>
+      <class>ThreeDLabel</class>
+      <extends>QWidget</extends>
+      <header>Widgets/ThreeDLabel.h</header>
+      <container>1</container>
+    </customwidget>
+    <customwidget>
+      <class>CalibrationChartWidget</class>
+      <extends>QWidget</extends>
+      <header>calibrationchartwidget.h</header>
+    </customwidget>
+    <customwidget>
+      <class>CalibrationDetailsPanel</class>
+      <extends>QWidget</extends>
+      <header>calibrationdetailspanel.h</header>
+    </customwidget>
+  </customwidgets>
+</ui>

@@ -1,0 +1,389 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{12345678-1234-1234-1234-123456789ABC}</ProjectGuid>
+    <Keyword>QtVS_v304</Keyword>
+    <ProjectName>BingoHeadSuite</ProjectName>
+    <RootNamespace>BingoHeadSuite</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings" />
+  <ImportGroup Label="Shared" />
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" />
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'" />
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <QtInstall>C:\Libs\Qt\5.15.3\5.15.3\msvc2019_64</QtInstall>
+    <IncludePath>$(QtInstall)\include;$(QtInstall)\include\QtWidgets;$(QtInstall)\include\QtCore;$(QtInstall)\include\QtGui;$(IncludePath)</IncludePath>
+    <LibraryPath>$(QtInstall)\lib;$(LibraryPath)</LibraryPath>
+    <ExecutablePath>$(QtInstall)\bin;$(ExecutablePath)</ExecutablePath>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <AdditionalIncludeDirectories>$(QtInstall)\include;$(QtInstall)\include\QtWidgets;$(QtInstall)\include\QtCore;$(QtInstall)\include\QtGui;$(QtInstall)\include\QtUiTools;.;.\PortAudio\include;.\GeneratedFiles;$(SolutionDir)PortAudio\include;$(ProjectDir)Sources;$(ProjectDir)Sources\Tools</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>UNICODE;_UNICODE;QT_WIDGETS_LIB;QT_GUI_LIB;QT_CORE_LIB;_DEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <AdditionalLibraryDirectories>$(QtInstall)\lib</AdditionalLibraryDirectories>
+      <AdditionalDependencies>qtmaind.lib;Qt5Widgets.lib;Qt5Gui.lib;Qt5Core.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>$(QtInstall)\include;$(QtInstall)\include\QtWidgets;$(QtInstall)\include\QtCore;$(QtInstall)\include\QtGui;$(QtInstall)\include\QtUiTools;.;.\PortAudio\include;.\GeneratedFiles;$(SolutionDir)PortAudio\include;$(ProjectDir)Sources;$(ProjectDir)Sources\Tools</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <AdditionalLibraryDirectories>$(QtInstall)\lib</AdditionalLibraryDirectories>
+      <AdditionalDependencies>qtmain.lib;Qt5Widgets.lib;Qt5Gui.lib;Qt5Core.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="Sources\Engines\audio_init.h" />
+    <ClInclude Include="Sources\Helpers\CalibrationTypes.h" />
+    <ClInclude Include="Sources\Helpers\CalibrationStorage.h" />
+    <ClInclude Include="Sources\Helpers\stimulusgenerator.h" />
+    <ClInclude Include="Sources\Helpers\uihelpers.h" />
+    <ClInclude Include="Sources\WaveTools\wav_writer_procflag.h" />
+    <ClInclude Include="GeneratedFiles\qrc_Resources.h" />
+    <ClInclude Include="GeneratedFiles\ui_AboutDialog.h" />
+    <ClInclude Include="GeneratedFiles\ui_CalibrationBrowserView.h" />
+    <ClInclude Include="GeneratedFiles\ui_CalibrationDetailsPanel.h" />
+    <ClInclude Include="GeneratedFiles\ui_CalibrationView.h" />
+    <ClInclude Include="GeneratedFiles\ui_PlaybackView.h" />
+    <ClInclude Include="GeneratedFiles\ui_PlotSettingsDialog.h" />
+    <ClInclude Include="GeneratedFiles\ui_RecordView.h" />
+    <ClInclude Include="GeneratedFiles\ui_settingswindow.h" />
+    <ClInclude Include="Tools\kiss_fft\_kiss_fft_guts_std_cpx.h" />
+    <ClInclude Include="Tools\kiss_fft\fftCommon.h" />
+    <ClInclude Include="Tools\kiss_fft\kiss_fft_std_cpx.h" />
+    <ClInclude Include="Tools\kiss_fft\kiss_fftr_std_cpx.h" />
+    <ClInclude Include="Tools\Calibration\Calibration.h" />
+    <ClInclude Include="Tools\Calibration\SpectralCalibrationEvaluator.h" />
+    <ClInclude Include="Tools\IRFilter\IRFilter.h" />
+    <ClInclude Include="Tools\Limiter\StereoLookaheadLimiter.h" />
+    <ClInclude Include="Tools\SmoothingMaker\SmoothingMaker.h" />
+    <ClInclude Include="Version\version.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Sources\Helpers\appsettings.cpp" />
+    <ClCompile Include="Sources\Engines\audio_init.cpp" />
+    <ClCompile Include="Sources\Engines\audioengine.cpp" />
+    <ClCompile Include="Sources\Engines\audiorecorder.cpp" />
+    <ClCompile Include="Sources\Engines\duplexengine.cpp" />
+    <ClCompile Include="Sources\Widgets\AboutDialog.cpp" />
+    <ClCompile Include="Sources\Widgets\CalibrationBrowserView.cpp" />
+    <ClCompile Include="Sources\Widgets\calibrationchartwidget.cpp" />
+    <ClCompile Include="Sources\Widgets\calibrationdetailspanel.cpp" />
+    <ClCompile Include="Sources\Widgets\CalibrationView.cpp" />
+    <ClCompile Include="Sources\Helpers\CalibrationIndex.cpp" />
+    <ClCompile Include="Sources\Helpers\CalibrationSession.cpp" />
+    <ClCompile Include="Sources\Helpers\CalibrationStorage.cpp" />
+    <ClCompile Include="Sources\Widgets\levelprogressbar.cpp" />
+    <ClCompile Include="Sources\main.cpp" />
+    <ClCompile Include="Sources\Widgets\mainwindow.cpp" />
+    <ClCompile Include="Sources\Widgets\PlaybackPlotWidget.cpp" />
+    <ClCompile Include="Sources\Widgets\playbackview.cpp" />
+    <ClCompile Include="Sources\Widgets\PlotSettingsDialog.cpp" />
+    <ClCompile Include="Sources\Engines\playerengine.cpp" />
+    <ClCompile Include="Sources\Engines\PortAudioWatchdog.cpp" />
+    <ClCompile Include="Sources\Widgets\recordview.cpp" />
+    <ClCompile Include="Sources\Widgets\settingswindow.cpp" />
+    <ClCompile Include="Sources\Widgets\ThreeDLabel.cpp" />
+    <ClCompile Include="Sources\Helpers\stimulusgenerator.cpp" />
+    <ClCompile Include="Sources\WaveTools\wav_writer_procflag.cpp" />
+    <ClCompile Include="GeneratedFiles\moc_AboutDialog.cpp" />
+    <ClCompile Include="GeneratedFiles\moc_appsettings.cpp" />
+    <ClCompile Include="GeneratedFiles\moc_audioengine.cpp" />
+    <ClCompile Include="GeneratedFiles\moc_audiorecorder.cpp" />
+    <ClCompile Include="GeneratedFiles\moc_duplexengine.cpp" />
+    <ClCompile Include="GeneratedFiles\moc_CalibrationBrowserView.cpp" />
+    <ClCompile Include="GeneratedFiles\moc_calibrationchartwidget.cpp" />
+    <ClCompile Include="GeneratedFiles\moc_calibrationdetailspanel.cpp" />
+    <ClCompile Include="GeneratedFiles\moc_CalibrationView.cpp" />
+    <ClCompile Include="GeneratedFiles\moc_CalibrationIndex.cpp" />
+    <ClCompile Include="GeneratedFiles\moc_CalibrationSession.cpp" />
+    <ClCompile Include="GeneratedFiles\moc_levelprogressbar.cpp" />
+    <ClCompile Include="GeneratedFiles\moc_mainwindow.cpp" />
+    <ClCompile Include="GeneratedFiles\moc_PlaybackPlotWidget.cpp" />
+    <ClCompile Include="GeneratedFiles\moc_playbackview.cpp" />
+    <ClCompile Include="GeneratedFiles\moc_PlotSettingsDialog.cpp" />
+    <ClCompile Include="GeneratedFiles\moc_playerengine.cpp" />
+    <ClCompile Include="GeneratedFiles\moc_PortAudioWatchdog.cpp" />
+    <ClCompile Include="GeneratedFiles\moc_recordview.cpp" />
+    <ClCompile Include="GeneratedFiles\moc_settingswindow.cpp" />
+    <ClCompile Include="GeneratedFiles\moc_ThreeDLabel.cpp" />
+    <ClCompile Include="GeneratedFiles\qrc_Resources.cpp" />
+    <ClCompile Include="Tools\kiss_fft\fftCommon.cpp" />
+    <ClCompile Include="Tools\kiss_fft\kiss_fft_std_cpx.cpp" />
+    <ClCompile Include="Tools\kiss_fft\kiss_fftr_std_cpx.cpp" />
+    <ClCompile Include="Tools\Calibration\Calibration.cpp" />
+    <ClCompile Include="Tools\Calibration\SpectralCalibrationEvaluator.cpp" />
+    <ClCompile Include="Tools\SmoothingMaker\SmoothingMaker.cpp" />
+    <ClCompile Include="Tools\IRFilter\IRFilter.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="Sources\Helpers\appsettings.h">
+      <Message>Generating moc_appsettings.cpp</Message>
+      <Command>$(QtInstall)\bin\moc.exe Sources\Helpers\appsettings.h -o GeneratedFiles\moc_appsettings.cpp</Command>
+      <Outputs>GeneratedFiles\moc_appsettings.cpp</Outputs>
+    </CustomBuild>
+    <CustomBuild Include="Sources\Engines\audioengine.h">
+      <Message>Generating moc_audioengine.cpp</Message>
+      <Command>$(QtInstall)\bin\moc.exe Sources\Engines\audioengine.h -o GeneratedFiles\moc_audioengine.cpp</Command>
+      <Outputs>GeneratedFiles\moc_audioengine.cpp</Outputs>
+    </CustomBuild>
+    <CustomBuild Include="Sources\Engines\audiorecorder.h">
+      <Message>Generating moc_audiorecorder.cpp</Message>
+      <Command>$(QtInstall)\bin\moc.exe Sources\Engines\audiorecorder.h -o GeneratedFiles\moc_audiorecorder.cpp</Command>
+      <Outputs>GeneratedFiles\moc_audiorecorder.cpp</Outputs>
+    </CustomBuild>
+    <CustomBuild Include="Sources\Engines\duplexengine.h">
+      <Message>Generating moc_duplexengine.cpp</Message>
+      <Command>$(QtInstall)\bin\moc.exe Sources\Engines\duplexengine.h -o GeneratedFiles\moc_duplexengine.cpp</Command>
+      <Outputs>GeneratedFiles\moc_duplexengine.cpp</Outputs>
+    </CustomBuild>
+    <CustomBuild Include="Sources\Widgets\AboutDialog.h">
+      <Message>Generating moc_AboutDialog.cpp</Message>
+      <Command>$(QtInstall)\bin\moc.exe Sources\Widgets\AboutDialog.h -o GeneratedFiles\moc_AboutDialog.cpp</Command>
+      <Outputs>GeneratedFiles\moc_AboutDialog.cpp</Outputs>
+    </CustomBuild>
+    <CustomBuild Include="Sources\Widgets\CalibrationBrowserView.h">
+      <Message>Generating moc_CalibrationBrowserView.cpp</Message>
+      <Command>$(QtInstall)\bin\moc.exe Sources\Widgets\CalibrationBrowserView.h -o GeneratedFiles\moc_CalibrationBrowserView.cpp</Command>
+      <Outputs>GeneratedFiles\moc_CalibrationBrowserView.cpp</Outputs>
+    </CustomBuild>
+    <CustomBuild Include="Sources\Widgets\calibrationchartwidget.h">
+      <Message>Generating moc_calibrationchartwidget.cpp</Message>
+      <Command>$(QtInstall)\bin\moc.exe Sources\Widgets\calibrationchartwidget.h -o GeneratedFiles\moc_calibrationchartwidget.cpp</Command>
+      <Outputs>GeneratedFiles\moc_calibrationchartwidget.cpp</Outputs>
+    </CustomBuild>
+    <CustomBuild Include="Sources\Widgets\calibrationdetailspanel.h">
+      <Message>Generating moc_calibrationdetailspanel.cpp</Message>
+      <Command>$(QtInstall)\bin\moc.exe Sources\Widgets\calibrationdetailspanel.h -o GeneratedFiles\moc_calibrationdetailspanel.cpp</Command>
+      <Outputs>GeneratedFiles\moc_calibrationdetailspanel.cpp</Outputs>
+    </CustomBuild>
+    <CustomBuild Include="Sources\Widgets\CalibrationView.h">
+      <Message>Generating moc_CalibrationView.cpp</Message>
+      <Command>$(QtInstall)\bin\moc.exe Sources\Widgets\CalibrationView.h -o GeneratedFiles\moc_CalibrationView.cpp</Command>
+      <Outputs>GeneratedFiles\moc_CalibrationView.cpp</Outputs>
+    </CustomBuild>
+    <CustomBuild Include="Sources\Helpers\CalibrationIndex.h">
+      <Message>Generating moc_CalibrationIndex.cpp</Message>
+      <Command>$(QtInstall)\bin\moc.exe Sources\Helpers\CalibrationIndex.h -o GeneratedFiles\moc_CalibrationIndex.cpp</Command>
+      <Outputs>GeneratedFiles\moc_CalibrationIndex.cpp</Outputs>
+    </CustomBuild>
+    <CustomBuild Include="Sources\Helpers\CalibrationSession.h">
+      <Message>Generating moc_CalibrationSession.cpp</Message>
+      <Command>$(QtInstall)\bin\moc.exe Sources\Helpers\CalibrationSession.h -o GeneratedFiles\moc_CalibrationSession.cpp</Command>
+      <Outputs>GeneratedFiles\moc_CalibrationSession.cpp</Outputs>
+    </CustomBuild>
+    <CustomBuild Include="Sources\Widgets\levelprogressbar.h">
+      <Message>Generating moc_levelprogressbar.cpp</Message>
+      <Command>$(QtInstall)\bin\moc.exe Sources\Widgets\levelprogressbar.h -o GeneratedFiles\moc_levelprogressbar.cpp</Command>
+      <Outputs>GeneratedFiles\moc_levelprogressbar.cpp</Outputs>
+    </CustomBuild>
+    <CustomBuild Include="Sources\Widgets\mainwindow.h">
+      <Message>Generating moc_mainwindow.cpp</Message>
+      <Command>$(QtInstall)\bin\moc.exe Sources\Widgets\mainwindow.h -o GeneratedFiles\moc_mainwindow.cpp</Command>
+      <Outputs>GeneratedFiles\moc_mainwindow.cpp</Outputs>
+    </CustomBuild>
+    <CustomBuild Include="Sources\Widgets\PlaybackPlotWidget.h">
+      <Message>Generating moc_PlaybackPlotWidget.cpp</Message>
+      <Command>$(QtInstall)\bin\moc.exe Sources\Widgets\PlaybackPlotWidget.h -o GeneratedFiles\moc_PlaybackPlotWidget.cpp</Command>
+      <Outputs>GeneratedFiles\moc_PlaybackPlotWidget.cpp</Outputs>
+    </CustomBuild>
+    <CustomBuild Include="Sources\Widgets\playbackview.h">
+      <Message>Generating moc_playbackview.cpp</Message>
+      <Command>$(QtInstall)\bin\moc.exe Sources\Widgets\playbackview.h -o GeneratedFiles\moc_playbackview.cpp</Command>
+      <Outputs>GeneratedFiles\moc_playbackview.cpp</Outputs>
+    </CustomBuild>
+    <CustomBuild Include="Sources\Widgets\PlotSettingsDialog.h">
+      <Message>Generating moc_PlotSettingsDialog.cpp</Message>
+      <Command>$(QtInstall)\bin\moc.exe Sources\Widgets\PlotSettingsDialog.h -o GeneratedFiles\moc_PlotSettingsDialog.cpp</Command>
+      <Outputs>GeneratedFiles\moc_PlotSettingsDialog.cpp</Outputs>
+    </CustomBuild>
+    <CustomBuild Include="Sources\Engines\playerengine.h">
+      <Message>Generating moc_playerengine.cpp</Message>
+      <Command>$(QtInstall)\bin\moc.exe Sources\Engines\playerengine.h -o GeneratedFiles\moc_playerengine.cpp</Command>
+      <Outputs>GeneratedFiles\moc_playerengine.cpp</Outputs>
+    </CustomBuild>
+    <CustomBuild Include="Sources\Engines\PortAudioWatchdog.h">
+      <Message>Generating moc_PortAudioWatchdog.cpp</Message>
+      <Command>$(QtInstall)\bin\moc.exe Sources\Engines\PortAudioWatchdog.h -o GeneratedFiles\moc_PortAudioWatchdog.cpp</Command>
+      <Outputs>GeneratedFiles\moc_PortAudioWatchdog.cpp</Outputs>
+    </CustomBuild>
+    <CustomBuild Include="Sources\Widgets\recordview.h">
+      <Message>Generating moc_recordview.cpp</Message>
+      <Command>$(QtInstall)\bin\moc.exe Sources\Widgets\recordview.h -o GeneratedFiles\moc_recordview.cpp</Command>
+      <Outputs>GeneratedFiles\moc_recordview.cpp</Outputs>
+    </CustomBuild>
+    <CustomBuild Include="Sources\Widgets\settingswindow.h">
+      <Message>Generating moc_settingswindow.cpp</Message>
+      <Command>$(QtInstall)\bin\moc.exe Sources\Widgets\settingswindow.h -o GeneratedFiles\moc_settingswindow.cpp</Command>
+      <Outputs>GeneratedFiles\moc_settingswindow.cpp</Outputs>
+    </CustomBuild>
+    <CustomBuild Include="Sources\Widgets\ThreeDLabel.h">
+      <Message>Generating moc_ThreeDLabel.cpp</Message>
+      <Command>$(QtInstall)\bin\moc.exe Sources\Widgets\ThreeDLabel.h -o GeneratedFiles\moc_ThreeDLabel.cpp</Command>
+      <Outputs>GeneratedFiles\moc_ThreeDLabel.cpp</Outputs>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="ui\AboutDialog.ui">
+      <Message>Generating ui_AboutDialog.h</Message>
+      <Command>$(QtInstall)\bin\uic.exe ui\AboutDialog.ui -o GeneratedFiles\ui_AboutDialog.h</Command>
+      <Outputs>GeneratedFiles\ui_AboutDialog.h</Outputs>
+    </CustomBuild>
+    <CustomBuild Include="ui\CalibrationBrowserView.ui">
+      <Message>Generating ui_CalibrationBrowserView.h</Message>
+      <Command>$(QtInstall)\bin\uic.exe ui\CalibrationBrowserView.ui -o GeneratedFiles\ui_CalibrationBrowserView.h</Command>
+      <Outputs>GeneratedFiles\ui_CalibrationBrowserView.h</Outputs>
+    </CustomBuild>
+    <CustomBuild Include="ui\CalibrationDetailsPanel.ui">
+      <Message>Generating ui_CalibrationDetailsPanel.h</Message>
+      <Command>$(QtInstall)\bin\uic.exe ui\CalibrationDetailsPanel.ui -o GeneratedFiles\ui_CalibrationDetailsPanel.h</Command>
+      <Outputs>GeneratedFiles\ui_CalibrationDetailsPanel.h</Outputs>
+    </CustomBuild>
+    <CustomBuild Include="ui\CalibrationView.ui">
+      <Message>Generating ui_CalibrationView.h</Message>
+      <Command>$(QtInstall)\bin\uic.exe ui\CalibrationView.ui -o GeneratedFiles\ui_CalibrationView.h</Command>
+      <Outputs>GeneratedFiles\ui_CalibrationView.h</Outputs>
+    </CustomBuild>
+    <CustomBuild Include="ui\PlaybackView.ui">
+      <Message>Generating ui_PlaybackView.h</Message>
+      <Command>$(QtInstall)\bin\uic.exe ui\PlaybackView.ui -o GeneratedFiles\ui_PlaybackView.h</Command>
+      <Outputs>GeneratedFiles\ui_PlaybackView.h</Outputs>
+    </CustomBuild>
+    <CustomBuild Include="ui\PlotSettingsDialog.ui">
+      <Message>Generating ui_PlotSettingsDialog.h</Message>
+      <Command>$(QtInstall)\bin\uic.exe ui\PlotSettingsDialog.ui -o GeneratedFiles\ui_PlotSettingsDialog.h</Command>
+      <Outputs>GeneratedFiles\ui_PlotSettingsDialog.h</Outputs>
+    </CustomBuild>
+    <CustomBuild Include="ui\RecordView.ui">
+      <Message>Generating ui_RecordView.h</Message>
+      <Command>$(QtInstall)\bin\uic.exe ui\RecordView.ui -o GeneratedFiles\ui_RecordView.h</Command>
+      <Outputs>GeneratedFiles\ui_RecordView.h</Outputs>
+    </CustomBuild>
+    <CustomBuild Include="ui\settingswindow.ui">
+      <Message>Generating ui_settingswindow.h</Message>
+      <Command>$(QtInstall)\bin\uic.exe ui\settingswindow.ui -o GeneratedFiles\ui_settingswindow.h</Command>
+      <Outputs>GeneratedFiles\ui_settingswindow.h</Outputs>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="Resources\Analyze.png" />
+    <Image Include="Resources\appicon.ico" />
+    <Image Include="Resources\Applay.png" />
+    <Image Include="Resources\Cancel.png" />
+    <Image Include="Resources\Checked.png" />
+    <Image Include="Resources\Compute.png" />
+    <Image Include="Resources\Continue.png" />
+    <Image Include="Resources\Head.png" />
+    <Image Include="Resources\OK.png" />
+    <Image Include="Resources\OpenFile.png" />
+    <Image Include="Resources\OpenFolder.png" />
+    <Image Include="Resources\Pause.png" />
+    <Image Include="Resources\Play.png" />
+    <Image Include="Resources\RadioChecked.png" />
+    <Image Include="Resources\RadioUnChecked.png" />
+    <Image Include="Resources\Record.png" />
+    <Image Include="Resources\Refresh.png" />
+    <Image Include="Resources\Revert.png" />
+    <Image Include="Resources\SaveProfile.png" />
+    <Image Include="Resources\Settings.png" />
+    <Image Include="Resources\SliderPointer.png" />
+    <Image Include="Resources\StepBack.png" />
+    <Image Include="Resources\StepNext.png" />
+    <Image Include="Resources\Stop.png" />
+    <Image Include="Resources\UnChecked.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="Resources\Resources.qrc">
+      <FileType>Document</FileType>
+      <Command>$(QtInstall)\bin\rcc.exe -name "Resources" -no-compress Resources\Resources.qrc -o GeneratedFiles\qrc_Resources.cpp</Command>
+      <Message>Rcc%27ing Resources.qrc...</Message>
+      <Outputs>.\GeneratedFiles\qrc_Resources.cpp;%(Outputs)</Outputs>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Version\app_version.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Version\inc_build.bat">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </None>
+  </ItemGroup>
+  <!-- Debug | x64 -->
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Link>
+      <AdditionalDependencies>
+        PortAudio.lib;%(AdditionalDependencies)
+      </AdditionalDependencies>
+      <AdditionalLibraryDirectories>
+        ..\libdx64;%(AdditionalLibraryDirectories)
+      </AdditionalLibraryDirectories>
+    </Link>
+    <PostBuildEvent>
+      <Command>xcopy /y /d "$(SolutionDir)bindx64\PortAudio.dll" "$(SolutionDir)WorkingDir"</Command>
+    </PostBuildEvent>
+    <PreBuildEvent>
+      <Command>call "$(ProjectDir)Version\inc_build.bat"</Command>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <!-- Release | x64 -->
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Link>
+      <AdditionalDependencies>
+        PortAudio.lib;%(AdditionalDependencies)
+      </AdditionalDependencies>
+      <AdditionalLibraryDirectories>
+        ..\libx64;%(AdditionalLibraryDirectories)
+      </AdditionalLibraryDirectories>
+      <SubSystem>Windows</SubSystem>
+    </Link>
+    <PostBuildEvent>
+      <Command>xcopy /y /d "$(SolutionDir)binx64\PortAudio.dll" "$(SolutionDir)WorkingDir"</Command>
+    </PostBuildEvent>
+    <ClCompile>
+      <PreprocessorDefinitions>QT_NO_DEBUG_OUTPUT;QT_NO_INFO_OUTPUT;_MBCS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <PreBuildEvent>
+      <Command>call "$(ProjectDir)Version\inc_build.bat"</Command>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <!-- 
+  <ItemGroup>
+    <Library Include="..\libdx64\PortAudio.lib" />
+  </ItemGroup>
+ -->
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets" />
+</Project>

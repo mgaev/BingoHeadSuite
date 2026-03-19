@@ -1,0 +1,506 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClInclude Include="Tools\kiss_fft\_kiss_fft_guts_std_cpx.h">
+      <Filter>Source Files\Tools\kiss_fft</Filter>
+    </ClInclude>
+    <ClInclude Include="Tools\kiss_fft\fftCommon.h">
+      <Filter>Source Files\Tools\kiss_fft</Filter>
+    </ClInclude>
+    <ClInclude Include="Tools\Calibration\Calibration.h">
+      <Filter>Source Files\Tools\Calibration</Filter>
+    </ClInclude>
+    <ClInclude Include="Tools\IRFilter\IRFilter.h">
+      <Filter>Source Files\Tools\IRFilter</Filter>
+    </ClInclude>
+    <ClInclude Include="Tools\kiss_fft\kiss_fft_std_cpx.h">
+      <Filter>Source Files\Tools\kiss_fft</Filter>
+    </ClInclude>
+    <ClInclude Include="Tools\kiss_fft\kiss_fftr_std_cpx.h">
+      <Filter>Source Files\Tools\kiss_fft</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneratedFiles\ui_CalibrationView.h">
+      <Filter>Source Files\ui_h</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneratedFiles\ui_PlaybackView.h">
+      <Filter>Source Files\ui_h</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneratedFiles\ui_RecordView.h">
+      <Filter>Source Files\ui_h</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneratedFiles\ui_settingswindow.h">
+      <Filter>Source Files\ui_h</Filter>
+    </ClInclude>
+    <ClInclude Include="Tools\SmoothingMaker\SmoothingMaker.h">
+      <Filter>Source Files\Tools\SmoothingMaker</Filter>
+    </ClInclude>
+    <ClInclude Include="Sources\WaveTools\wav_writer_procflag.h">
+      <Filter>Source Files\Tools\WaveTools</Filter>
+    </ClInclude>
+    <ClInclude Include="Sources\Helpers\CalibrationStorage.h">
+      <Filter>Source Files\Tools\Helpers</Filter>
+    </ClInclude>
+    <ClInclude Include="Sources\Helpers\stimulusgenerator.h">
+      <Filter>Source Files\Tools\Helpers</Filter>
+    </ClInclude>
+    <ClInclude Include="Sources\Helpers\uihelpers.h">
+      <Filter>Source Files\Tools\Helpers</Filter>
+    </ClInclude>
+    <ClInclude Include="Sources\Engines\audio_init.h">
+      <Filter>Source Files\Engines</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneratedFiles\qrc_Resources.h">
+      <Filter>Source Files\Resources\Generated</Filter>
+    </ClInclude>
+    <ClInclude Include="Tools\Limiter\StereoLookaheadLimiter.h">
+      <Filter>Source Files\Tools\Limiter</Filter>
+    </ClInclude>
+    <ClInclude Include="Sources\Helpers\CalibrationTypes.h">
+      <Filter>Source Files\Tools\Helpers</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneratedFiles\ui_CalibrationBrowserView.h">
+      <Filter>Source Files\ui_h</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneratedFiles\ui_CalibrationDetailsPanel.h">
+      <Filter>Source Files\ui_h</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneratedFiles\ui_AboutDialog.h">
+      <Filter>Source Files\ui_h</Filter>
+    </ClInclude>
+    <ClInclude Include="GeneratedFiles\ui_PlotSettingsDialog.h">
+      <Filter>Source Files\ui_h</Filter>
+    </ClInclude>
+    <ClInclude Include="Version\version.h">
+      <Filter>Source Files\Version</Filter>
+    </ClInclude>
+    <ClInclude Include="Tools\Calibration\SpectralCalibrationEvaluator.h">
+      <Filter>Source Files\Tools\Calibration</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{5E6DF3E5-4630-4AA7-A58B-3A9B25B5D2D4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{B5E7F1E7-4B37-4DF6-AB38-F4D2A4B9D6C3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Libs">
+      <UniqueIdentifier>{763930f4-5640-4043-81b6-736963e2c278}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Tools">
+      <UniqueIdentifier>{6d64b687-dd16-47d2-b9b1-529930eba0e2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Tools\Calibration">
+      <UniqueIdentifier>{1c104ea1-a08f-4914-9460-28a668057a8b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Tools\IRFilter">
+      <UniqueIdentifier>{db21dc5a-32b3-4fc9-8606-b5a1d1a2c7b4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Tools\kiss_fft">
+      <UniqueIdentifier>{ee7788ee-f6c2-4896-8d2d-84f531d8b689}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Tools\SmoothingMaker">
+      <UniqueIdentifier>{ae34ada8-5a0d-4e8b-a3a9-f04a19dea949}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Tools\Windowing">
+      <UniqueIdentifier>{0a2a4713-2899-41e4-b130-a1757ab399cd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Widgets">
+      <UniqueIdentifier>{0a2fd5a2-122a-43fa-8739-fe6ad6645496}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\moc">
+      <UniqueIdentifier>{e8b7694d-90ad-41ee-a0d7-cfa1bcc13f28}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Engines">
+      <UniqueIdentifier>{61361e06-dc0e-4839-8c8e-6613a8a805a6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\ui_h">
+      <UniqueIdentifier>{a2fadcb9-4b02-48b8-adb6-8ba6b9df04fc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Tools\WaveTools">
+      <UniqueIdentifier>{d0c3a1d5-da4e-4542-b61f-0c6e3afb49e2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Tools\Helpers">
+      <UniqueIdentifier>{a260bf28-b925-4bb0-8afe-3395338d8e4d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Widgets\UI">
+      <UniqueIdentifier>{79518296-d889-4588-8517-416206010a3f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Widgets\Code">
+      <UniqueIdentifier>{49ad36dd-a6c8-43ee-b816-5312f187bc52}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Resources">
+      <UniqueIdentifier>{b792a67f-4f9b-4c2f-a510-e49f04468e61}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Resources\PNG">
+      <UniqueIdentifier>{972e7023-9a06-4a74-8e69-4538af750be7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Resources\Generated">
+      <UniqueIdentifier>{050b9b11-47a9-4f3f-867d-a4c1e9d8268f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Widgets\LevelProgressBar">
+      <UniqueIdentifier>{1e6c8252-5c77-4599-8f70-ef145ce3b717}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Tools\Limiter">
+      <UniqueIdentifier>{6b8997f6-c1f4-447b-9fbd-440ac6a4583b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Widgets\ThreeDLabel">
+      <UniqueIdentifier>{7dcbba25-1519-480f-a2af-57b25d100d84}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Resources\ico">
+      <UniqueIdentifier>{d461034c-4af5-45cc-ac24-0f42780e35b7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Version">
+      <UniqueIdentifier>{4612d706-b4e4-489d-bd31-a3ab0d3f6f63}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Tools\kiss_fft\fftCommon.cpp">
+      <Filter>Source Files\Tools\kiss_fft</Filter>
+    </ClCompile>
+    <ClCompile Include="Tools\Calibration\Calibration.cpp">
+      <Filter>Source Files\Tools\Calibration</Filter>
+    </ClCompile>
+    <ClCompile Include="Tools\IRFilter\IRFilter.cpp">
+      <Filter>Source Files\Tools\IRFilter</Filter>
+    </ClCompile>
+    <ClCompile Include="Tools\kiss_fft\kiss_fft_std_cpx.cpp">
+      <Filter>Source Files\Tools\kiss_fft</Filter>
+    </ClCompile>
+    <ClCompile Include="Tools\kiss_fft\kiss_fftr_std_cpx.cpp">
+      <Filter>Source Files\Tools\kiss_fft</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\moc_appsettings.cpp">
+      <Filter>Source Files\moc</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\moc_audioengine.cpp">
+      <Filter>Source Files\moc</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\moc_audiorecorder.cpp">
+      <Filter>Source Files\moc</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\moc_duplexengine.cpp">
+      <Filter>Source Files\moc</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\moc_CalibrationView.cpp">
+      <Filter>Source Files\moc</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\moc_CalibrationIndex.cpp">
+      <Filter>Source Files\moc</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\moc_CalibrationSession.cpp">
+      <Filter>Source Files\moc</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\moc_mainwindow.cpp">
+      <Filter>Source Files\moc</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\moc_PlaybackPlotWidget.cpp">
+      <Filter>Source Files\moc</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\moc_playbackview.cpp">
+      <Filter>Source Files\moc</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\moc_playerengine.cpp">
+      <Filter>Source Files\moc</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\moc_recordview.cpp">
+      <Filter>Source Files\moc</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\moc_settingswindow.cpp">
+      <Filter>Source Files\moc</Filter>
+    </ClCompile>
+    <ClCompile Include="Sources\Engines\audio_init.cpp">
+      <Filter>Source Files\Engines</Filter>
+    </ClCompile>
+    <ClCompile Include="Sources\Engines\audioengine.cpp">
+      <Filter>Source Files\Engines</Filter>
+    </ClCompile>
+    <ClCompile Include="Sources\Engines\audiorecorder.cpp">
+      <Filter>Source Files\Engines</Filter>
+    </ClCompile>
+    <ClCompile Include="Sources\Engines\duplexengine.cpp">
+      <Filter>Source Files\Engines</Filter>
+    </ClCompile>
+    <ClCompile Include="Sources\Engines\playerengine.cpp">
+      <Filter>Source Files\Engines</Filter>
+    </ClCompile>
+    <ClCompile Include="Tools\SmoothingMaker\SmoothingMaker.cpp">
+      <Filter>Source Files\Tools\SmoothingMaker</Filter>
+    </ClCompile>
+    <ClCompile Include="Sources\WaveTools\wav_writer_procflag.cpp">
+      <Filter>Source Files\Tools\WaveTools</Filter>
+    </ClCompile>
+    <ClCompile Include="Sources\Helpers\appsettings.cpp">
+      <Filter>Source Files\Tools\Helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="Sources\Helpers\CalibrationIndex.cpp">
+      <Filter>Source Files\Tools\Helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="Sources\Helpers\CalibrationSession.cpp">
+      <Filter>Source Files\Tools\Helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="Sources\Helpers\CalibrationStorage.cpp">
+      <Filter>Source Files\Tools\Helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="Sources\Helpers\stimulusgenerator.cpp">
+      <Filter>Source Files\Tools\Helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="Sources\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Sources\Widgets\CalibrationView.cpp">
+      <Filter>Source Files\Widgets\Code</Filter>
+    </ClCompile>
+    <ClCompile Include="Sources\Widgets\mainwindow.cpp">
+      <Filter>Source Files\Widgets\Code</Filter>
+    </ClCompile>
+    <ClCompile Include="Sources\Widgets\PlaybackPlotWidget.cpp">
+      <Filter>Source Files\Widgets\Code</Filter>
+    </ClCompile>
+    <ClCompile Include="Sources\Widgets\playbackview.cpp">
+      <Filter>Source Files\Widgets\Code</Filter>
+    </ClCompile>
+    <ClCompile Include="Sources\Widgets\recordview.cpp">
+      <Filter>Source Files\Widgets\Code</Filter>
+    </ClCompile>
+    <ClCompile Include="Sources\Widgets\settingswindow.cpp">
+      <Filter>Source Files\Widgets\Code</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\qrc_Resources.cpp">
+      <Filter>Source Files\Resources\Generated</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\moc_PortAudioWatchdog.cpp">
+      <Filter>Source Files\moc</Filter>
+    </ClCompile>
+    <ClCompile Include="Sources\Engines\PortAudioWatchdog.cpp">
+      <Filter>Source Files\Engines</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\moc_levelprogressbar.cpp">
+      <Filter>Source Files\moc</Filter>
+    </ClCompile>
+    <ClCompile Include="Sources\Widgets\levelprogressbar.cpp">
+      <Filter>Source Files\Widgets\LevelProgressBar</Filter>
+    </ClCompile>
+    <ClCompile Include="Sources\Widgets\ThreeDLabel.cpp">
+      <Filter>Source Files\Widgets\ThreeDLabel</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\moc_ThreeDLabel.cpp">
+      <Filter>Source Files\moc</Filter>
+    </ClCompile>
+    <ClCompile Include="Sources\Widgets\CalibrationBrowserView.cpp">
+      <Filter>Source Files\Widgets\Code</Filter>
+    </ClCompile>
+    <ClCompile Include="Sources\Widgets\calibrationchartwidget.cpp">
+      <Filter>Source Files\Widgets\Code</Filter>
+    </ClCompile>
+    <ClCompile Include="Sources\Widgets\calibrationdetailspanel.cpp">
+      <Filter>Source Files\Widgets\Code</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\moc_CalibrationBrowserView.cpp">
+      <Filter>Source Files\moc</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\moc_calibrationchartwidget.cpp">
+      <Filter>Source Files\moc</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\moc_calibrationdetailspanel.cpp">
+      <Filter>Source Files\moc</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\moc_AboutDialog.cpp">
+      <Filter>Source Files\moc</Filter>
+    </ClCompile>
+    <ClCompile Include="GeneratedFiles\moc_PlotSettingsDialog.cpp">
+      <Filter>Source Files\moc</Filter>
+    </ClCompile>
+    <ClCompile Include="Sources\Widgets\AboutDialog.cpp">
+      <Filter>Source Files\Widgets\Code</Filter>
+    </ClCompile>
+    <ClCompile Include="Sources\Widgets\PlotSettingsDialog.cpp">
+      <Filter>Source Files\Widgets\Code</Filter>
+    </ClCompile>
+    <ClCompile Include="Tools\Calibration\SpectralCalibrationEvaluator.cpp">
+      <Filter>Source Files\Tools\Calibration</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="Sources\Engines\audioengine.h">
+      <Filter>Source Files\Engines</Filter>
+    </CustomBuild>
+    <CustomBuild Include="Sources\Engines\audiorecorder.h">
+      <Filter>Source Files\Engines</Filter>
+    </CustomBuild>
+    <CustomBuild Include="Sources\Engines\duplexengine.h">
+      <Filter>Source Files\Engines</Filter>
+    </CustomBuild>
+    <CustomBuild Include="Sources\Engines\playerengine.h">
+      <Filter>Source Files\Engines</Filter>
+    </CustomBuild>
+    <CustomBuild Include="Sources\Helpers\appsettings.h">
+      <Filter>Source Files\Tools\Helpers</Filter>
+    </CustomBuild>
+    <CustomBuild Include="Sources\Helpers\CalibrationIndex.h">
+      <Filter>Source Files\Tools\Helpers</Filter>
+    </CustomBuild>
+    <CustomBuild Include="Sources\Helpers\CalibrationSession.h">
+      <Filter>Source Files\Tools\Helpers</Filter>
+    </CustomBuild>
+    <CustomBuild Include="ui\CalibrationView.ui">
+      <Filter>Source Files\Widgets\UI</Filter>
+    </CustomBuild>
+    <CustomBuild Include="ui\PlaybackView.ui">
+      <Filter>Source Files\Widgets\UI</Filter>
+    </CustomBuild>
+    <CustomBuild Include="ui\RecordView.ui">
+      <Filter>Source Files\Widgets\UI</Filter>
+    </CustomBuild>
+    <CustomBuild Include="ui\settingswindow.ui">
+      <Filter>Source Files\Widgets\UI</Filter>
+    </CustomBuild>
+    <CustomBuild Include="Sources\Widgets\CalibrationView.h">
+      <Filter>Source Files\Widgets\Code</Filter>
+    </CustomBuild>
+    <CustomBuild Include="Sources\Widgets\mainwindow.h">
+      <Filter>Source Files\Widgets\Code</Filter>
+    </CustomBuild>
+    <CustomBuild Include="Sources\Widgets\PlaybackPlotWidget.h">
+      <Filter>Source Files\Widgets\Code</Filter>
+    </CustomBuild>
+    <CustomBuild Include="Sources\Widgets\playbackview.h">
+      <Filter>Source Files\Widgets\Code</Filter>
+    </CustomBuild>
+    <CustomBuild Include="Sources\Widgets\recordview.h">
+      <Filter>Source Files\Widgets\Code</Filter>
+    </CustomBuild>
+    <CustomBuild Include="Sources\Widgets\settingswindow.h">
+      <Filter>Source Files\Widgets\Code</Filter>
+    </CustomBuild>
+    <CustomBuild Include="Resources\Resources.qrc">
+      <Filter>Source Files\Resources</Filter>
+    </CustomBuild>
+    <CustomBuild Include="Sources\Engines\PortAudioWatchdog.h">
+      <Filter>Source Files\Engines</Filter>
+    </CustomBuild>
+    <CustomBuild Include="Sources\Widgets\levelprogressbar.h">
+      <Filter>Source Files\Widgets\LevelProgressBar</Filter>
+    </CustomBuild>
+    <CustomBuild Include="Sources\Widgets\ThreeDLabel.h">
+      <Filter>Source Files\Widgets\ThreeDLabel</Filter>
+    </CustomBuild>
+    <CustomBuild Include="ui\CalibrationBrowserView.ui">
+      <Filter>Source Files\Widgets\UI</Filter>
+    </CustomBuild>
+    <CustomBuild Include="ui\CalibrationDetailsPanel.ui">
+      <Filter>Source Files\Widgets\UI</Filter>
+    </CustomBuild>
+    <CustomBuild Include="Sources\Widgets\CalibrationBrowserView.h">
+      <Filter>Source Files\Widgets\Code</Filter>
+    </CustomBuild>
+    <CustomBuild Include="Sources\Widgets\calibrationchartwidget.h">
+      <Filter>Source Files\Widgets\Code</Filter>
+    </CustomBuild>
+    <CustomBuild Include="Sources\Widgets\calibrationdetailspanel.h">
+      <Filter>Source Files\Widgets\Code</Filter>
+    </CustomBuild>
+    <CustomBuild Include="ui\PlotSettingsDialog.ui">
+      <Filter>Source Files\Widgets\UI</Filter>
+    </CustomBuild>
+    <CustomBuild Include="ui\AboutDialog.ui">
+      <Filter>Source Files\Widgets\UI</Filter>
+    </CustomBuild>
+    <CustomBuild Include="Sources\Widgets\AboutDialog.h">
+      <Filter>Source Files\Widgets\Code</Filter>
+    </CustomBuild>
+    <CustomBuild Include="Sources\Widgets\PlotSettingsDialog.h">
+      <Filter>Source Files\Widgets\Code</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="Resources\RadioUnChecked.png">
+      <Filter>Source Files\Resources\PNG</Filter>
+    </Image>
+    <Image Include="Resources\SliderPointer.png">
+      <Filter>Source Files\Resources\PNG</Filter>
+    </Image>
+    <Image Include="Resources\UnChecked.png">
+      <Filter>Source Files\Resources\PNG</Filter>
+    </Image>
+    <Image Include="Resources\Checked.png">
+      <Filter>Source Files\Resources\PNG</Filter>
+    </Image>
+    <Image Include="Resources\RadioChecked.png">
+      <Filter>Source Files\Resources\PNG</Filter>
+    </Image>
+    <Image Include="Resources\SliderPointer.png">
+      <Filter>Source Files\Resources\PNG</Filter>
+    </Image>
+    <Image Include="Resources\Pause.png">
+      <Filter>Source Files\Resources\PNG</Filter>
+    </Image>
+    <Image Include="Resources\Play.png">
+      <Filter>Source Files\Resources\PNG</Filter>
+    </Image>
+    <Image Include="Resources\Record.png">
+      <Filter>Source Files\Resources\PNG</Filter>
+    </Image>
+    <Image Include="Resources\StepBack.png">
+      <Filter>Source Files\Resources\PNG</Filter>
+    </Image>
+    <Image Include="Resources\StepNext.png">
+      <Filter>Source Files\Resources\PNG</Filter>
+    </Image>
+    <Image Include="Resources\Stop.png">
+      <Filter>Source Files\Resources\PNG</Filter>
+    </Image>
+    <Image Include="Resources\Analyze.png">
+      <Filter>Source Files\Resources\PNG</Filter>
+    </Image>
+    <Image Include="Resources\Applay.png">
+      <Filter>Source Files\Resources\PNG</Filter>
+    </Image>
+    <Image Include="Resources\Cancel.png">
+      <Filter>Source Files\Resources\PNG</Filter>
+    </Image>
+    <Image Include="Resources\Compute.png">
+      <Filter>Source Files\Resources\PNG</Filter>
+    </Image>
+    <Image Include="Resources\Continue.png">
+      <Filter>Source Files\Resources\PNG</Filter>
+    </Image>
+    <Image Include="Resources\OK.png">
+      <Filter>Source Files\Resources\PNG</Filter>
+    </Image>
+    <Image Include="Resources\OpenFile.png">
+      <Filter>Source Files\Resources\PNG</Filter>
+    </Image>
+    <Image Include="Resources\OpenFolder.png">
+      <Filter>Source Files\Resources\PNG</Filter>
+    </Image>
+    <Image Include="Resources\Refresh.png">
+      <Filter>Source Files\Resources\PNG</Filter>
+    </Image>
+    <Image Include="Resources\SaveProfile.png">
+      <Filter>Source Files\Resources\PNG</Filter>
+    </Image>
+    <Image Include="Resources\Settings.png">
+      <Filter>Source Files\Resources\PNG</Filter>
+    </Image>
+    <Image Include="Resources\Revert.png">
+      <Filter>Source Files\Resources\PNG</Filter>
+    </Image>
+    <Image Include="Resources\appicon.ico">
+      <Filter>Source Files\Resources\ico</Filter>
+    </Image>
+    <Image Include="Resources\Head.png">
+      <Filter>Source Files\Resources\PNG</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Version\app_version.rc">
+      <Filter>Source Files\Version</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Version\inc_build.bat">
+      <Filter>Source Files\Version</Filter>
+    </None>
+  </ItemGroup>
+</Project>

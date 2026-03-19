@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ui version="4.0">
+  <class>CalibrationView</class>
+  <widget class="QWidget" name="CalibrationView">
+    <property name="windowTitle">
+      <string>Calibration</string>
+    </property>
+    <property name="styleSheet">
+      <string notr="true">
+        QWidget#CalibrationView{background-color:#000000;}
+        QFrame#frameRoot{background-color:#181818;color:#0ed145;border:1px solid #333;border-radius:10px;}
+        QLabel{color:#0ed145;}
+        QLineEdit,QComboBox,QSpinBox,QDoubleSpinBox,QCheckBox,QRadioButton,QTextEdit{background:#181818;color:#0ed145;border:1px solid #333;border-radius:6px;padding:4px;}
+        QSlider::groove:horizontal{height:6px;background:#1f1f1f;border-radius:3px;}
+        QSlider::handle:horizontal{image:url(:/SliderPointer.png);width:16px;height:16px;margin:-5px 0;}
+        QPushButton{background:#181818;color:#0ed145;border:1px solid #333;border-radius:8px;padding:8px;}
+        QPushButton:hover{background:#505050;}
+        QPushButton:disabled{color:#4a4a4a;}
+        QCheckBox::indicator:checked{image:url(:/Checked.png);width:16px;height:16px;}
+        QCheckBox::indicator:unchecked{image:url(:/UnChecked.png);}
+        QRadioButton::indicator:checked{image:url(:/RadioChecked.png);width:16px;height:16px;}
+        QRadioButton::indicator:unchecked{image:url(:/RadioUnChecked.png);}
+        QTabWidget::pane{border-top:none;background-color:#181818;color:#0ed145;border-radius:10px;}
+        QTabBar::tab{background-color:#181818;border-bottom:none;color:#0ed145;border:1px solid #333;border-radius:8px;padding:8px;}
+        QTabBar::tab:selected{background-color:#303030;color:#0ed145;border:1px solid #333;border-radius:8px;padding:8px;}
+        QTabBar::tab:hover{background-color:#505050;color:#0ed145;border:1px solid #333;border-radius:8px;padding:8px;}
+        QComboBox QAbstractItemView {
+        background: #0f0f10;color: #0ed145;border: 1px solid #303030;outline: none;selection-background-color: #123b12;selection-color: #b6ffb6;}
+        QComboBox QAbstractItemView::item { padding: 4px 10px;height: 22px;}
+        QComboBox QAbstractItemView::item:selected { background:#123b12; color:#b6ffb6; }
+        QComboBox QAbstractItemView::item:hover    { background:#1a471a; }
+        QComboBox QAbstractItemView QScrollBar:vertical { background:#0f0f10; width:10px; margin:0; }
+        QComboBox QAbstractItemView QScrollBar::handle:vertical { background:#2a2a2a; min-height:24px; border-radius:4px; }
+        QComboBox QAbstractItemView QScrollBar::add-line:vertical,
+        QComboBox QAbstractItemView QScrollBar::sub-line:vertical { height:0; }
+      </string>
+    </property>
+
+    <layout class="QVBoxLayout" name="mainLayout">
+      <property name="leftMargin"><number>8</number></property>
+      <property name="topMargin"><number>8</number></property>
+      <property name="rightMargin"><number>8</number></property>
+      <property name="bottomMargin"><number>8</number></property>
+      <property name="spacing"><number>8</number></property>
+
+      <item>
+        <widget class="QFrame" name="frameRoot">
+          <property name="frameShape"><enum>QFrame::NoFrame</enum></property>
+          <layout class="QVBoxLayout" name="frameLayout">
+            <property name="leftMargin"><number>12</number></property>
+            <property name="topMargin"><number>12</number></property>
+            <property name="rightMargin"><number>12</number></property>
+            <property name="bottomMargin"><number>12</number></property>
+            <property name="spacing"><number>8</number></property>
+
+
+            <!-- Levels + time -->
+            <item>
+              <layout class="QHBoxLayout" name="levelsLayout">
+                <item><widget class="QLabel" name="leftLabel"><property name="text"><string>L</string></property></widget></item>
+                <item>
+                  <widget class="LevelProgressBar" name="leftChannelBar">
+                    <property name="minimum"><number>0</number></property>
+                    <property name="maximum"><number>100</number></property>
+                    <property name="value"><number>0</number></property>
+                    <property name="textVisible"><bool>false</bool></property>
+                  </widget>
+                </item>
+                <item><widget class="QLabel" name="rightLabel"><property name="text"><string>R</string></property></widget></item>
+                <item>
+                  <widget class="LevelProgressBar" name="rightChannelBar">
+                    <property name="minimum"><number>0</number></property>
+                    <property name="maximum"><number>100</number></property>
+                    <property name="value"><number>0</number></property>
+                    <property name="textVisible"><bool>false</bool></property>
+                  </widget>
+                </item>
+                <item>
+                  <spacer name="levelsSpacer">
+                    <property name="orientation"><enum>Qt::Horizontal</enum></property>
+                    <property name="sizeHint"><size><width>10</width><height>20</height></size></property>
+                  </spacer>
+                </item>
+                <item>
+                  <widget class="QLabel" name="timeLabel">
+                    <property name="text"><string>00:00</string></property>
+                    <property name="alignment"><set>Qt::AlignRight|Qt::AlignVCenter</set></property>
+                    <property name="font"><font><pointsize>16</pointsize><bold>true</bold></font></property>
+                  </widget>
+                </item>
+              </layout>
+            </item>
+            
+            <!-- Ref channel + DUT mode -->
+            <item>
+              <layout class="QHBoxLayout" name="modeLayout">
+                <item><widget class="QLabel" name="refLabel"><property name="text"><string>Reference channel:</string></property></widget></item>
+                <item>
+                  <widget class="QRadioButton" name="refLeftRadio">
+                    <property name="text"><string>Left</string></property>
+                    <attribute name="buttonGroup"><string notr="true">refGroup</string></attribute>
+                  </widget>
+                </item>
+                <item>
+                  <widget class="QRadioButton" name="refRightRadio">
+                    <property name="text"><string>Right</string></property>
+                    <attribute name="buttonGroup"><string notr="true">refGroup</string></attribute>
+                  </widget>
+                </item>
+                <item><spacer name="sp1"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint"><size><width>20</width><height>20</height></size></property></spacer></item>
+                <item><widget class="QLabel" name="dutModeLabel"><property name="text"><string>DUT microphones:</string></property></widget></item>
+                <item>
+                  <widget class="QRadioButton" name="dutSameRadio">
+                    <property name="text"><string>Same</string></property>
+                    <attribute name="buttonGroup"><string notr="true">dutGroup</string></attribute>
+                  </widget>
+                </item>
+                <item>
+                  <widget class="QRadioButton" name="dutDifferentRadio">
+                    <property name="text"><string>Different</string></property>
+                    <attribute name="buttonGroup"><string notr="true">dutGroup</string></attribute>
+                  </widget>
+                </item>
+                <item><spacer name="sp2"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint"><size><width>20</width><height>20</height></size></property></spacer></item>
+              </layout>
+            </item>
+            
+            <!-- Source row -->
+            <item>
+              <layout class="QHBoxLayout" name="sourceLayout">
+                <item><widget class="QLabel" name="sourceLabel"><property name="text"><string>Signal source:</string></property></widget></item>
+                <item>
+                  <widget class="QRadioButton" name="srcExternalRadio">
+                    <property name="text"><string>External</string></property>
+                    <attribute name="buttonGroup"><string notr="true">srcGroup</string></attribute>
+                  </widget>
+                </item>
+                <item>
+                  <widget class="QRadioButton" name="srcFileRadio">
+                    <property name="text"><string>File</string></property>
+                    <attribute name="buttonGroup"><string notr="true">srcGroup</string></attribute>
+                  </widget>
+                </item>
+                <item>
+                  <widget class="QRadioButton" name="srcSineRadio">
+                    <property name="text"><string>Sine</string></property>
+                    <attribute name="buttonGroup"><string notr="true">srcGroup</string></attribute>
+                  </widget>
+                </item>
+                <item>
+                  <widget class="QRadioButton" name="srcWhiteRadio">
+                    <property name="text"><string>White</string></property>
+                    <attribute name="buttonGroup"><string notr="true">srcGroup</string></attribute>
+                  </widget>
+                </item>
+                <item>
+                  <widget class="QRadioButton" name="srcPinkRadio">
+                    <property name="text"><string>Pink</string></property>
+                    <attribute name="buttonGroup"><string notr="true">srcGroup</string></attribute>
+                  </widget>
+                </item>
+              </layout>
+            </item>
+            
+            <!-- File row -->
+            <item>
+              <layout class="QHBoxLayout" name="fileLayout">
+                <item>
+                  <widget class="QLineEdit" name="fileLineEdit">
+                    <property name="readOnly"><bool>true</bool></property>
+                    <property name="placeholderText"><string>Choose stimulus file (for File source)</string></property>
+                  </widget>
+                </item>
+                <item><widget class="QPushButton" name="browseButton"><property name="text"><string>Browse</string></property></widget></item>
+              </layout>
+            </item>
+            
+            <!-- Sine params -->
+            <item>
+              <layout class="QHBoxLayout" name="sineLayout">
+                <item><widget class="QLabel" name="f0Label"><property name="text"><string>F0</string></property></widget></item>
+                <item>
+                  <widget class="QDoubleSpinBox" name="f0Spin">
+                    <property name="minimum"><double>20.0</double></property>
+                    <property name="maximum"><double>24000.0</double></property><property name="value"><double>1000.0</double></property>
+                  </widget>
+                </item>
+                <item><widget class="QLabel" name="sweepLabel"><property name="text"><string>Sweep</string></property></widget></item>
+                <item>
+                  <widget class="QComboBox" name="sweepCombo">
+                    <item><property name="text"><string>Log</string></property></item>
+                    <item><property name="text"><string>Linear</string></property></item>
+                  </widget>
+                </item>
+                <item><widget class="QLabel" name="ampLabel"><property name="text"><string>Amp (dBFS)</string></property></widget></item>
+                <item>
+                  <widget class="QDoubleSpinBox" name="ampSpin">
+                    <property name="minimum"><double>-60.0</double></property>
+                    <property name="maximum"><double>0.0</double></property><property name="value"><double>-12.0</double></property>
+                  </widget>
+                </item>
+                <item><widget class="QLabel" name="durLabel"><property name="text"><string>Duration (s)</string></property></widget></item>
+                <item>
+                  <widget class="QDoubleSpinBox" name="durSpin">
+                    <property name="minimum"><double>1.0</double></property>
+                    <property name="maximum"><double>600.0</double></property><property name="value"><double>10.0</double></property>
+                  </widget>
+                </item>
+              </layout>
+            </item>
+            
+            <!-- Notes -->
+            <item>
+              <layout class="QFormLayout" name="notesLayout">
+                <item row="0" column="0"><widget class="QLabel" name="nameLbl"><property name="text"><string>Name</string></property></widget></item>
+                <item row="0" column="1"><widget class="QLineEdit" name="nameEdit" /></item>
+                <item row="1" column="0"><widget class="QLabel" name="locLbl"><property name="text"><string>Location</string></property></widget></item>
+                <item row="1" column="1"><widget class="QLineEdit" name="locationEdit" /></item>
+                <item row="2" column="0"><widget class="QLabel" name="condLbl"><property name="text"><string>Conditions</string></property></widget></item>
+                <item row="2" column="1"><widget class="QLineEdit" name="conditionsEdit" /></item>
+                <item row="3" column="0"><widget class="QLabel" name="descLbl"><property name="text"><string>Description</string></property></widget></item>
+                <item row="3" column="1"><widget class="QTextEdit" name="descEdit" /></item>
+              </layout>
+            </item>
+            
+            <!-- Controls -->
+            <item>
+              <layout class="QHBoxLayout" name="ctrlLayout">
+                <item><widget class="QPushButton" name="startButton"><property name="text"><string>Start</string></property></widget></item>
+                <item>
+                  <spacer name="ctrlSpacer">
+                    <property name="orientation"><enum>Qt::Horizontal</enum></property>
+                    <property name="sizeHint"><size><width>40</width><height>20</height></size></property>
+                  </spacer>
+                </item>
+                <item><widget class="QPushButton" name="computeButton"><property name="text"><string>Compute</string></property><property name="enabled"><bool>false</bool></property></widget></item>
+                <item><widget class="QPushButton" name="saveButton"><property name="text"><string>Save Profile</string></property><property name="enabled"><bool>false</bool></property></widget></item>
+                <item><widget class="QPushButton" name="analyzeButton"><property name="text"><string>Analyze</string></property><property name="enabled"><bool>false</bool></property></widget></item>
+                <item><widget class="QPushButton" name="settingsButton"><property name="text"><string>Settings</string></property></widget></item>
+              </layout>
+            </item>
+
+
+          </layout>
+        </widget>
+      </item>
+
+    </layout>
+  </widget>
+
+  <!-- Button groups -->
+  <buttongroups>
+    <buttongroup name="refGroup" />
+    <buttongroup name="dutGroup" />
+    <buttongroup name="srcGroup" />
+  </buttongroups>
+
+  <resources />
+  <connections />
+  <customwidgets>
+    <customwidget>
+      <class>LevelProgressBar</class>
+      <extends>QWidget</extends>
+      <header>Widgets/LevelProgressBar.h</header>
+      <container>1</container>
+    </customwidget>
+    <customwidget>
+      <class>ThreeDLabel</class>
+      <extends>QWidget</extends>
+      <header>Widgets/ThreeDLabel.h</header>
+      <container>1</container>
+    </customwidget>
+  </customwidgets>
+</ui>

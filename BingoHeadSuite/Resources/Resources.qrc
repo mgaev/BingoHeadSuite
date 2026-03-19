@@ -1,0 +1,29 @@
+<RCC>
+    <qresource prefix="/">
+        <file>Analyze.png</file>
+        <file>appicon.ico</file>
+        <file>Applay.png</file>
+        <file>Cancel.png</file>
+        <file>Checked.png</file>
+        <file>Compute.png</file>
+        <file>Head.png</file>
+        <file>Continue.png</file>
+        <file>OK.png</file>
+        <file>OpenFile.png</file>
+        <file>OpenFolder.png</file>
+        <file>Pause.png</file>
+        <file>Play.png</file>
+        <file>RadioChecked.png</file>
+        <file>RadioUnChecked.png</file>
+        <file>Record.png</file>
+        <file>Refresh.png</file>
+        <file>Revert.png</file>
+        <file>SaveProfile.png</file>
+        <file>Settings.png</file>
+        <file>SliderPointer.png</file>
+        <file>StepBack.png</file>
+        <file>StepNext.png</file>
+        <file>Stop.png</file>
+        <file>UnChecked.png</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,326 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{32EC67BF-D75E-4828-8E8E-A5956BACC452}</ProjectGuid>
+    <RootNamespace>PortAudio</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <PropertyGroup Label="Vcpkg">
+    <VcpkgEnabled>false</VcpkgEnabled>
+    <VcpkgManifestInstall>false</VcpkgManifestInstall>
+    <VcpkgAutoLink>false</VcpkgAutoLink>
+    <VcpkgApplocalDeps>false</VcpkgApplocalDeps>
+  </PropertyGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <OutDir>$(SolutionDir)bindx64\</OutDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <IntDir>$(SolutionDir)tmp\$(ProjectName)\$(Configuration)\$(PlatformName)\</IntDir>
+    <LibraryPath>$(MSBuildProgramFiles32)\Microsoft SDKs\Windows\v7.0A\Lib\x64;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <IntDir>$(SolutionDir)tmp\$(ProjectName)\$(Configuration)\$(PlatformName)\</IntDir>
+    <OutDir>$(SolutionDir)binx64\</OutDir>
+    <LibraryPath>$(MSBuildProgramFiles32)\Microsoft SDKs\Windows\v7.0A\Lib\x64;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <IntDir>$(SolutionDir)tmp\$(ProjectName)\$(Configuration)\$(PlatformName)\</IntDir>
+    <OutDir>$(SolutionDir)bind\</OutDir>
+    <LibraryPath>$(MSBuildProgramFiles32)\Microsoft SDKs\Windows\v7.0A\Lib;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <OutDir>$(SolutionDir)bin\</OutDir>
+    <IntDir>$(SolutionDir)tmp\$(ProjectName)\$(Configuration)\$(PlatformName)\</IntDir>
+    <LibraryPath>$(MSBuildProgramFiles32)\Microsoft SDKs\Windows\v7.0A\Lib;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level2</WarningLevel>
+      <ForcedIncludeFiles>
+      </ForcedIncludeFiles>
+      <PreprocessorDefinitions>WIN32;_USRDLL;PA_ENABLE_DEBUG_OUTPUT;PAWIN_USE_WDMKS_DEVICE_INFO;PA_WDMKS_NO_KSGUID_LIB;PA_USE_ASIO=0;PA_USE_DS=0;PA_USE_WMME=1;PA_USE_WASAPI=1;PA_USE_WDMKS=1;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(ProjectDir);$(ProjectDir)\src\common;$(ProjectDir)\include;$(ProjectDir)\src\os\win;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link />
+    <Link>
+      <ModuleDefinitionFile>.\portaudio.def</ModuleDefinitionFile>
+      <AdditionalDependencies>ksuser.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <ImportLibrary>$(SolutionDir)libd\$(TargetName).lib</ImportLibrary>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level2</WarningLevel>
+      <ForcedIncludeFiles>
+      </ForcedIncludeFiles>
+      <PreprocessorDefinitions>_WIN64;_USRDLL;PA_ENABLE_DEBUG_OUTPUT;PAWIN_USE_WDMKS_DEVICE_INFO;PA_WDMKS_NO_KSGUID_LIB;PA_USE_ASIO=1;PA_USE_DS=0;PA_USE_WMME=1;PA_USE_WASAPI=1;PA_USE_WDMKS=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(ProjectDir);$(ProjectDir)\src\common;$(ProjectDir)\include;$(ProjectDir)\src\os\win;$(ProjectDir)\asio\common;$(ProjectDir)\asio\host;$(ProjectDir)\asio\host\pc;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link />
+    <Link>
+      <ModuleDefinitionFile>.\portaudio.def</ModuleDefinitionFile>
+      <AdditionalDependencies>%(AdditionalDependencies)</AdditionalDependencies>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <ImportLibrary>$(SolutionDir)libdx64\$(TargetName).lib</ImportLibrary>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level2</WarningLevel>
+      <ForcedIncludeFiles>
+      </ForcedIncludeFiles>
+      <PreprocessorDefinitions>WIN32;_USRDLL;PA_ENABLE_DEBUG_OUTPUT;PAWIN_USE_WDMKS_DEVICE_INFO;PA_WDMKS_NO_KSGUID_LIB;PA_USE_ASIO=0;PA_USE_DS=0;PA_USE_WMME=1;PA_USE_WASAPI=1;PA_USE_WDMKS=1;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(ProjectDir);$(ProjectDir)\src\common;$(ProjectDir)\include;$(ProjectDir)\src\os\win;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link />
+    <Link>
+      <ModuleDefinitionFile>.\portaudio.def</ModuleDefinitionFile>
+      <AdditionalDependencies>ksuser.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <ImportLibrary>$(SolutionDir)lib\$(TargetName).lib</ImportLibrary>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level2</WarningLevel>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <ForcedIncludeFiles>
+      </ForcedIncludeFiles>
+      <PreprocessorDefinitions>_WIN64;_USRDLL;PA_ENABLE_DEBUG_OUTPUT;PAWIN_USE_WDMKS_DEVICE_INFO;PA_WDMKS_NO_KSGUID_LIB;PA_USE_ASIO=1;PA_USE_DS=0;PA_USE_WMME=1;PA_USE_WASAPI=1;PA_USE_WDMKS=0;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(ProjectDir);$(ProjectDir)\src\common;$(ProjectDir)\include;$(ProjectDir)\src\os\win;$(ProjectDir)\asio\common;$(ProjectDir)\asio\host;$(ProjectDir)\asio\host\pc;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link />
+    <Link>
+      <ModuleDefinitionFile>.\portaudio.def</ModuleDefinitionFile>
+      <AdditionalDependencies>%(AdditionalDependencies)</AdditionalDependencies>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <ImportLibrary>$(SolutionDir)libx64\$(TargetName).lib</ImportLibrary>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <None Include="asiosdk\driver\asiosample.def" />
+    <None Include="include\pa_asio.h" />
+    <ClInclude Include="asiosdk\common\asio.h" />
+    <ClInclude Include="asiosdk\common\asiodrvr.h" />
+    <ClInclude Include="asiosdk\common\asiosys.h" />
+    <ClInclude Include="asiosdk\common\combase.h" />
+    <ClInclude Include="asiosdk\common\iasiodrv.h" />
+    <ClInclude Include="asiosdk\common\wxdebug.h" />
+    <ClInclude Include="asiosdk\driver\asiosmpl.h" />
+    <ClInclude Include="asiosdk\host\asiodrivers.h" />
+    <ClInclude Include="asiosdk\host\ginclude.h" />
+    <ClInclude Include="asiosdk\host\pc\asiolist.h" />
+    <ClInclude Include="include\pa_jack.h" />
+    <ClInclude Include="include\pa_linux_alsa.h" />
+    <ClInclude Include="include\pa_mac_core.h" />
+    <ClInclude Include="include\pa_win_ds.h" />
+    <ClInclude Include="include\pa_win_wasapi.h" />
+    <ClInclude Include="include\pa_win_waveformat.h" />
+    <ClInclude Include="include\pa_win_wdmks.h" />
+    <ClInclude Include="include\pa_win_wmme.h" />
+    <ClInclude Include="include\PortAudio.h" />
+    <ClInclude Include="src\common\pa_allocation.h" />
+    <ClInclude Include="src\common\pa_converters.h" />
+    <ClInclude Include="src\common\pa_cpuload.h" />
+    <ClInclude Include="src\common\pa_debugprint.h" />
+    <ClInclude Include="src\common\pa_dither.h" />
+    <ClInclude Include="src\common\pa_endianness.h" />
+    <ClInclude Include="src\common\pa_gitrevision.h" />
+    <ClInclude Include="src\common\pa_hostapi.h" />
+    <ClInclude Include="src\common\pa_memorybarrier.h" />
+    <ClInclude Include="src\common\pa_process.h" />
+    <ClInclude Include="src\common\pa_ringbuffer.h" />
+    <ClInclude Include="src\common\pa_stream.h" />
+    <ClInclude Include="src\common\pa_trace.h" />
+    <ClInclude Include="src\common\pa_types.h" />
+    <ClInclude Include="src\common\pa_util.h" />
+    <None Include="src\hostapi\asio\iasiothiscallresolver.h" />
+    <None Include="src\hostapi\coreaudio\pa_mac_core_blocking.h" />
+    <None Include="src\hostapi\coreaudio\pa_mac_core_internal.h" />
+    <None Include="src\hostapi\coreaudio\pa_mac_core_utilities.h" />
+    <ClInclude Include="src\hostapi\dsound\pa_win_ds_dynlink.h" />
+    <ClInclude Include="src\hostapi\wasapi\mingw-include\audioclient.h" />
+    <ClInclude Include="src\hostapi\wasapi\mingw-include\AudioSessionTypes.h" />
+    <ClInclude Include="src\hostapi\wasapi\mingw-include\devicetopology.h" />
+    <ClInclude Include="src\hostapi\wasapi\mingw-include\endpointvolume.h" />
+    <ClInclude Include="src\hostapi\wasapi\mingw-include\functiondiscoverykeys.h" />
+    <ClInclude Include="src\hostapi\wasapi\mingw-include\functiondiscoverykeys_devpkey.h" />
+    <ClInclude Include="src\hostapi\wasapi\mingw-include\ks.h" />
+    <ClInclude Include="src\hostapi\wasapi\mingw-include\ksguid.h" />
+    <ClInclude Include="src\hostapi\wasapi\mingw-include\ksmedia.h" />
+    <ClInclude Include="src\hostapi\wasapi\mingw-include\ksproxy.h" />
+    <ClInclude Include="src\hostapi\wasapi\mingw-include\ksuuids.h" />
+    <ClInclude Include="src\hostapi\wasapi\mingw-include\mmdeviceapi.h" />
+    <ClInclude Include="src\hostapi\wasapi\mingw-include\PropIdl.h" />
+    <ClInclude Include="src\hostapi\wasapi\mingw-include\propkey.h" />
+    <ClInclude Include="src\hostapi\wasapi\mingw-include\propkeydef.h" />
+    <ClInclude Include="src\hostapi\wasapi\mingw-include\propsys.h" />
+    <ClInclude Include="src\hostapi\wasapi\mingw-include\rpcsal.h" />
+    <ClInclude Include="src\hostapi\wasapi\mingw-include\sal.h" />
+    <ClInclude Include="src\hostapi\wasapi\mingw-include\sdkddkver.h" />
+    <ClInclude Include="src\hostapi\wasapi\mingw-include\ShTypes.h" />
+    <ClInclude Include="src\hostapi\wasapi\mingw-include\structuredquery.h" />
+    <ClInclude Include="src\hostapi\wasapi\mingw-include\winapifamily.h" />
+    <ClInclude Include="src\os\win\pa_win_coinitialize.h" />
+    <ClInclude Include="src\os\win\pa_win_wdmks_utils.h" />
+    <ClInclude Include="src\os\win\pa_x86_plain_converters.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="asiosdk\common\asio.cpp" />
+    <ClCompile Include="asiosdk\common\asiodrvr.cpp" />
+    <ClCompile Include="asiosdk\common\combase.cpp" />
+    <ClCompile Include="asiosdk\common\debugmessage.cpp" />
+    <ClCompile Include="asiosdk\common\dllentry.cpp" />
+    <ClCompile Include="asiosdk\common\register.cpp" />
+    <ClCompile Include="asiosdk\driver\asiosmpl.cpp" />
+    <ClCompile Include="asiosdk\driver\macnanosecs.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="asiosdk\driver\mactimer.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="asiosdk\driver\makesamp.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="asiosdk\driver\wintimer.cpp" />
+    <ClCompile Include="asiosdk\host\asiodrivers.cpp" />
+    <ClCompile Include="asiosdk\host\pc\asiolist.cpp" />
+    <ClCompile Include="src\common\pa_allocation.c" />
+    <ClCompile Include="src\common\pa_converters.c" />
+    <ClCompile Include="src\common\pa_cpuload.c" />
+    <ClCompile Include="src\common\pa_debugprint.c" />
+    <ClCompile Include="src\common\pa_dither.c" />
+    <ClCompile Include="src\common\pa_front.c" />
+    <ClCompile Include="src\common\pa_process.c" />
+    <ClCompile Include="src\common\pa_ringbuffer.c" />
+    <ClCompile Include="src\common\pa_stream.c" />
+    <ClCompile Include="src\common\pa_trace.c" />
+    <None Include="src\hostapi\alsa\pa_linux_alsa.c">
+      <FileType>CppCode</FileType>
+    </None>
+    <None Include="src\hostapi\asihpi\pa_linux_asihpi.c">
+      <FileType>CppCode</FileType>
+    </None>
+    <None Include="src\hostapi\asio\iasiothiscallresolver.cpp" />
+    <ClCompile Include="src\hostapi\asio\pa_asio.cpp" />
+    <None Include="src\hostapi\coreaudio\pa_mac_core.c">
+      <FileType>CppCode</FileType>
+    </None>
+    <None Include="src\hostapi\coreaudio\pa_mac_core_blocking.c">
+      <FileType>CppCode</FileType>
+    </None>
+    <None Include="src\hostapi\coreaudio\pa_mac_core_utilities.c">
+      <FileType>CppCode</FileType>
+    </None>
+    <ClCompile Include="src\hostapi\dsound\pa_win_ds.c" />
+    <ClCompile Include="src\hostapi\dsound\pa_win_ds_dynlink.c" />
+    <None Include="src\hostapi\jack\pa_jack.c">
+      <FileType>CppCode</FileType>
+    </None>
+    <None Include="src\hostapi\oss\pa_unix_oss.c">
+      <FileType>CppCode</FileType>
+    </None>
+    <None Include="src\hostapi\oss\recplay.c">
+      <FileType>CppCode</FileType>
+    </None>
+    <ClCompile Include="src\hostapi\skeleton\pa_hostapi_skeleton.c" />
+    <ClCompile Include="src\hostapi\wasapi\pa_win_wasapi.c" />
+    <ClCompile Include="src\hostapi\wdmks\pa_win_wdmks.c" />
+    <ClCompile Include="src\hostapi\wmme\pa_win_wmme.c" />
+    <ClCompile Include="src\os\win\pa_win_coinitialize.c" />
+    <ClCompile Include="src\os\win\pa_win_hostapis.c" />
+    <ClCompile Include="src\os\win\pa_win_util.c" />
+    <ClCompile Include="src\os\win\pa_win_waveformat.c" />
+    <ClCompile Include="src\os\win\pa_win_wdmks_utils.c" />
+    <ClCompile Include="src\os\win\pa_x86_plain_converters.c" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="portaudio.def" />
+    <None Include="ReadMe.txt" />
+    <None Include="src\hostapi\asio\Callback_adaptation_.pdf" />
+    <None Include="src\hostapi\asio\Pa_ASIO.pdf" />
+    <None Include="src\SConscript" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="src\hostapi\asio\ASIO-README.txt" />
+    <None Include="src\hostapi\coreaudio\notes.txt" />
+    <None Include="src\hostapi\oss\low_latency_tip.txt" />
+    <Text Include="src\hostapi\skeleton\README.txt" />
+    <Text Include="src\hostapi\wasapi\readme.txt" />
+    <Text Include="src\hostapi\wdmks\readme.txt" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

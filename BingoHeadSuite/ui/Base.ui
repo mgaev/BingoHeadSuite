@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ui version="4.0">
+  <class>SettingsWindow</class>
+  <widget class="QWidget" name="SettingsWindow">
+    <property name="windowTitle">
+      <string>Settings</string>
+    </property>
+    <property name="styleSheet">
+      <string notr="true">
+        QWidget#SettingsWindow{background-color:#000000;}
+        QFrame#frameRoot{background-color:#181818;color:#0ed145;border:1px solid #333;border-radius:10px;}
+        QLabel{color:#0ed145;}
+        QLineEdit,QComboBox,QSpinBox,QCheckBox,QRadioButton{background:#181818;color:#0ed145;border:1px solid #333;border-radius:6px;padding:4px;}
+        QSlider::groove:horizontal{height:6px;background:#1f1f1f;border-radius:3px;}
+        QSlider::handle:horizontal{image:url(:/SliderPointer.png);width:16px;height:16px;margin:-5px 0;}
+        QPushButton{background:#181818;color:#0ed145;border:1px solid #333;border-radius:8px;padding:8px;}
+        QPushButton:hover{background:#505050;}
+        QPushButton:disabled{color:#4a4a4a;}
+        QCheckBox::indicator:checked{image:url(:/Checked.png);width:16px;height:16px;}
+        QCheckBox::indicator:unchecked{image:url(:/UnChecked.png);}
+        QRadioButton::indicator:checked{image:url(:/RadioChecked.png);width:16px;height:16px;}
+        QRadioButton::indicator:unchecked{image:url(:/RadioUnChecked.png);}
+        QTabWidget::pane{border-top:none;background-color:#181818;color:#0ed145;border-radius:10px;}
+        QTabBar::tab{background-color:#181818;border-bottom:none;color:#0ed145;border:1px solid #333;border-radius:8px;padding:8px;}
+        QTabBar::tab:selected{background-color:#303030;color:#0ed145;border:1px solid #333;border-radius:8px;padding:8px;}
+        QTabBar::tab:hover{background-color:#505050;color:#0ed145;border:1px solid #333;border-radius:8px;padding:8px;}
+      </string>
+    </property>
+
+    <layout class="QVBoxLayout" name="mainLayout">
+      <property name="leftMargin"><number>8</number></property>
+      <property name="topMargin"><number>8</number></property>
+      <property name="rightMargin"><number>8</number></property>
+      <property name="bottomMargin"><number>8</number></property>
+      <property name="spacing"><number>8</number></property>
+
+      <item>
+        <widget class="QFrame" name="frameRoot">
+          <property name="frameShape"><enum>QFrame::NoFrame</enum></property>
+          <layout class="QVBoxLayout" name="frameLayout">
+            <property name="leftMargin"><number>12</number></property>
+            <property name="topMargin"><number>12</number></property>
+            <property name="rightMargin"><number>12</number></property>
+            <property name="bottomMargin"><number>12</number></property>
+            <property name="spacing"><number>8</number></property>
+
+
+
+
+
+
+          </layout>
+        </widget>
+      </item>
+
+    </layout>
+  </widget>
+
+  <resources />
+  <connections />
+  <customwidgets>
+    <customwidget>
+      <class>LevelProgressBar</class>
+      <extends>QWidget</extends>
+      <header>Widgets/LevelProgressBar.h</header>
+      <container>1</container>
+    </customwidget>
+    <customwidget>
+      <class>ThreeDLabel</class>
+      <extends>QWidget</extends>
+      <header>Widgets/ThreeDLabel.h</header>
+      <container>1</container>
+    </customwidget>
+  </customwidgets>
+</ui>
